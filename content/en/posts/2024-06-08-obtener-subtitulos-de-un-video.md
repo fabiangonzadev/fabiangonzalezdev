@@ -1,134 +1,80 @@
 ---
-title: 'Cómo Obtener Subtítulos de un Video Usando JavaScript en la Consola'
+title: 'How to Download Video Subtitles with JavaScript'
 date: '2024-06-08'
 layout: post
-tags: [Javascript, Truco]
-excerpt: >-
-  Aprende cómo extraer y descargar subtítulos de videos utilizando JavaScript directamente desde la consola del navegador.
-description: >-
-  Este tutorial te enseñará cómo utilizar JavaScript en la consola del navegador para extraer y descargar subtítulos de videos que ya los tienen disponibles.
-image: '/images/blogs/bajarsubtitulos.webp'
-thumb_image: '/images/blogs/bajarsubtitulos.webp'
+slug: 'download-video-subtitles-with-javascript'
+translationKey: 'download-video-subtitles'
+aliases:
+  - '/en/posts/2024-06-08-obtener-subtitulos-de-un-video/'
+tags: [JavaScript, Tips]
+description: 'Use the browser console to save existing subtitles and captions from an HTML5 video as WebVTT files.'
+image: '/images/blogs/download-video-subtitles.webp'
+thumb_image: '/images/blogs/download-video-subtitles.webp'
 style: code
 author: fabiansato
 ---
 
-## Introducción
+## Introduction
 
-En este tutorial aprenderás cómo extraer y descargar subtítulos de videos utilizando JavaScript directamente desde la consola del navegador. Este método es útil para videos que ya tienen subtítulos embebidos y te permite guardarlos fácilmente en tu dispositivo.
+If a video publishes subtitles as a separate HTML5 text track, you can save them from the browser console. This is useful when you want to read the captions offline or refer to them while studying.
 
-## Requisitos
+## What you need
 
-- Navegador web (preferiblemente Chrome o Firefox)
-- Video con subtítulos embebidos
+- A desktop browser such as Chrome or Firefox.
+- A video with an accessible subtitle or caption track, usually published as a WebVTT file.
+- Permission to download or reuse the captions.
 
-## Pasos
+## 1. Open the video and turn on captions
 
-### 1. Abrir el Video y Activar Subtítulos
+Open the video page and enable captions in the player. Some players add their subtitle tracks only after you choose a language.
 
-Primero, abre el video del cual quieres extraer los subtítulos y asegúrate de que los subtítulos están activados.
+## 2. Open the browser console
 
-### 2. Abrir la Consola del Navegador
+Open Developer Tools with `Ctrl+Shift+I` on Windows or Linux, or `Cmd+Option+I` on macOS. Select the **Console** tab.
 
-Abre las herramientas de desarrollo de tu navegador. Puedes hacerlo presionando `Ctrl+Shift+I` (Windows/Linux) o `Cmd+Opt+I` (Mac), y luego seleccionando la pestaña "Consola".
+## 3. Save the available tracks
 
-### 3. Ejecutar el Script de JavaScript
+The script looks for HTML `<track>` elements marked as subtitles or captions. Review it before running it in the console.
 
-Copia y pega el siguiente script en la consola y presiona Enter:
-
-
-#### Ejemplo de Script para YouTube:
 ```javascript
-// Asegúrate de que los subtítulos estén activados en el video antes de ejecutar el script
+(async () => {
+  const tracks = document.querySelectorAll(
+    'video track[kind="subtitles"][src], video track[kind="captions"][src]'
+  );
 
-(function() {
-    function downloadFile(filename, content) {
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(new Blob([content], { type: 'text/plain' }));
-        a.setAttribute('download', filename);
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
+  if (tracks.length === 0) {
+    console.info('No accessible HTML5 subtitle tracks were found.');
+    return;
+  }
+
+  for (const track of tracks) {
+    try {
+      const response = await fetch(track.src);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+      const file = new Blob([await response.text()], { type: 'text/vtt' });
+      const url = URL.createObjectURL(file);
+      const link = document.createElement('a');
+      const language = (track.srclang || track.label || 'captions')
+        .replace(/[^a-z0-9_-]/gi, '-');
+
+      link.href = url;
+      link.download = `subtitles-${language}.vtt`;
+      document.body.append(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    } catch (error) {
+      console.warn('Could not download this track:', error.message);
     }
-
-    function getSubtitles() {
-        const subtitles = [];
-        const tracks = document.querySelectorAll('track');
-        
-        tracks.forEach(track => {
-            if (track.kind === 'subtitles' || track.kind === 'captions') {
-                fetch(track.src)
-                    .then(response => response.text())
-                    .then(text => {
-                        subtitles.push(text);
-                        // Download each subtitle track
-                        downloadFile(`subtitles_${track.label || track.srclang}.vtt`, text);
-                    })
-                    .catch(err => console.error('Error fetching subtitles:', err));
-            }
-        });
-
-        if (subtitles.length === 0) {
-            console.log('No subtitles found.');
-        }
-    }
-
-    getSubtitles();
+  }
 })();
-
 ```
-#### Adaptación a Otras Plataformas:
-```javascript
-(function() {
-    function downloadFile(filename, content) {
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(new Blob([content], { type: 'text/plain' }));
-        a.setAttribute('download', filename);
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-    }
 
-    function getSubtitles() {
-        const subtitles = [];
-        // Modifica el selector para encontrar las etiquetas de subtítulos en la plataforma
-        const subtitleElements = document.querySelectorAll('track, .subtitle-element-selector');
-        
-        subtitleElements.forEach(subtitleElement => {
-            const src = subtitleElement.src || subtitleElement.getAttribute('data-src');
-            if (src) {
-                fetch(src)
-                    .then(response => response.text())
-                    .then(text => {
-                        subtitles.push(text);
-                        // Download each subtitle track
-                        const label = subtitleElement.label || subtitleElement.getAttribute('data-label') || 'subtitle';
-                        downloadFile(`subtitles_${label}.vtt`, text);
-                    })
-                    .catch(err => console.error('Error fetching subtitles:', err));
-            }
-        });
+## How it works
 
-        if (subtitles.length === 0) {
-            console.log('No subtitles found.');
-        }
-    }
+The script reads each track URL, fetches the caption text and creates a temporary download link. The downloaded file retains the timing information from the original track. If the browser asks whether to allow multiple downloads, review the files you expect before continuing.
 
-    getSubtitles();
-})();
+## What about YouTube and other players?
 
-```
-## Explicación del Script
-
-`downloadFile(filename, content)`
-Esta función crea y descarga un archivo con el contenido proporcionado.
-
-`getSubtitles()`
- Esta función busca todos los elementos <track> en el DOM, verifica si son subtítulos o captions, y descarga el archivo de subtítulos.
-
-## Conclusión
-
-Con este simple script, puedes extraer y descargar subtítulos de cualquier video que los tenga embebidos en la página. Esto puede ser especialmente útil para estudiar y tener una referencia escrita de los contenidos de video.
-Recursos Adicionales
-
-¡Feliz aprendizaje!
+The example works with standard HTML5 text tracks. YouTube and other custom players may expose captions through their own player or a transcript instead, so the script may find no tracks there. Use the player’s transcript or official download feature when available. The script cannot recover subtitles that are burned into the picture or access tracks that require permissions the page does not grant.

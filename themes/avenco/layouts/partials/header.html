@@ -58,6 +58,8 @@
                 
               {{ end }}
 
+              {{ partial "language-menu.html" . }}
+
               {{ if .Site.Language.Params.menu.button.cta__button__url }}
               <li class="nav__item">
                 <a href="{{ .Site.Language.Params.menu.button.cta__button__url }}" 

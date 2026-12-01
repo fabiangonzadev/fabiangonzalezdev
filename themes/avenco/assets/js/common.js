@@ -13,11 +13,22 @@ document.addEventListener("DOMContentLoaded", function () {
 
   menuButton.addEventListener('click', () => setMenu(true));
   closeButton.addEventListener('click', () => setMenu(false));
+  document.addEventListener('click', (event) => {
+    const languageMenu = navigation.querySelector('.site-language details[open]');
+    if (languageMenu && !languageMenu.contains(event.target)) languageMenu.open = false;
+  });
   document.addEventListener('keydown', (event) => {
+    const languageMenu = navigation.querySelector('.site-language details[open]');
+    if (event.key === 'Escape' && languageMenu) {
+      event.preventDefault();
+      languageMenu.open = false;
+      languageMenu.querySelector('summary').focus();
+      return;
+    }
     if (!navigation.classList.contains('is-open')) return;
     if (event.key === 'Escape') setMenu(false);
     if (event.key !== 'Tab') return;
-    const controls = Array.from(navigation.querySelectorAll('button, a[href]'))
+    const controls = Array.from(navigation.querySelectorAll('button, a[href], summary'))
       .filter((control) => control.getClientRects().length);
     const first = controls[0];
     const last = controls[controls.length - 1];

@@ -3,3 +3,6 @@
 
 <script defer src="{{ ($script | minify | fingerprint).RelPermalink }}"></script>
 <script defer src="{{ ($commonJs | minify | fingerprint).RelPermalink }}"></script>
+{{ with resources.Get "js/preferences.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}"></script>
+{{ end }}

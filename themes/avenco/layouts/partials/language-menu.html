@@ -1,0 +1,23 @@
+<li class="nav__item site-language">
+  <details>
+    <summary class="nav__link">
+      <span class="screen-reader-text">{{ if eq .Lang "es" }}Idioma: {{ else }}Language: {{ end }}</span>
+      {{ .Site.Language.LanguageName }}
+    </summary>
+    <ul class="site-language__options list-reset">
+      {{ $page := . }}
+      {{ range .Sites }}
+        {{ $site := . }}
+        {{ $destination := $site.Home }}
+        {{ range $page.AllTranslations }}
+          {{ if eq .Lang $site.Language.Lang }}{{ $destination = . }}{{ end }}
+        {{ end }}
+        <li>
+          <a class="nav__link" href="{{ $destination.RelPermalink }}" lang="{{ .Language.Lang }}"
+             hreflang="{{ .Language.Lang }}" data-site-language="{{ .Language.Lang }}"
+             {{ if eq $page.Lang .Language.Lang }}aria-current="true"{{ end }}>{{ .Language.LanguageName }}</a>
+        </li>
+      {{ end }}
+    </ul>
+  </details>
+</li>

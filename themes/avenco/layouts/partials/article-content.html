@@ -1,10 +1,10 @@
 <div class="article col col-4 col-d-6 col-t-12">
   <div class="article__inner">
 
-    {{ if .Params.Image }}
+    {{ with or .Params.thumb_image .Params.image }}
       <div class="image-wrap">
-        <a class="article__image" href="{{ .RelPermalink }}">
-          <img loading="lazy" decoding="async" src="{{ .Params.Image | relURL }}" alt="{{ .Title }}">
+        <a class="article__image" href="{{ $.RelPermalink }}">
+          <img loading="lazy" decoding="async" src="{{ . | relURL }}" alt="{{ $.Title }}">
         </a>
       </div>
     {{ end }}

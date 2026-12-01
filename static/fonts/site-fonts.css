@@ -1,0 +1,40 @@
+/* Nunito and Ionicons. Licenses are in this directory. */
+@font-face {
+  font-family: Nunito;
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("./nunito-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: Ionicons;
+  font-style: normal;
+  font-weight: normal;
+  font-display: block;
+  src: url("./ionicons.woff2") format("woff2");
+}
+.ion::before {
+  display: inline-block;
+  font-family: Ionicons !important;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1;
+  text-transform: none;
+  -webkit-font-smoothing: antialiased;
+}
+.ion-ios-arrow-back::before { content: "\f3cf"; }
+.ion-ios-arrow-down::before { content: "\f3d0"; }
+.ion-ios-arrow-forward::before { content: "\f3d1"; }
+.ion-ios-paper-plane::before { content: "\f1dd"; }
+.ion-logo-codepen::before { content: "\f230"; }
+.ion-logo-facebook::before { content: "\f236"; }
+.ion-logo-github::before { content: "\f239"; }
+.ion-logo-linkedin::before { content: "\f240"; }
+.ion-logo-pinterest::before { content: "\f244"; }
+.ion-logo-twitter::before { content: "\f2b0"; }
+.ion-logo-vimeo::before { content: "\f2c4"; }
+.ion-logo-whatsapp::before { content: "\f2c5"; }
+.ion-logo-youtube::before { content: "\f34f"; }
+.ion-md-arrow-forward::before { content: "\f287"; }
+.ion-md-arrow-round-forward::before { content: "\f28a"; }
+.ion-md-close::before { content: "\f2c0"; }

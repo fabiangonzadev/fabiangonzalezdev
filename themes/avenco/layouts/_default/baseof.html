@@ -3,7 +3,7 @@
 
 {{ partial "head.html" . }}
 
-  <body id="top">
+  <body id="top"{{ if and hugo.IsProduction (not hugo.IsServer) }} data-analytics-id="{{ .Site.Config.Services.GoogleAnalytics.ID }}"{{ end }}>
     <a class="skip-link" href="#site-content">{{ if eq .Lang "es" }}Saltar al contenido{{ else }}Skip to content{{ end }}</a>
 
     {{ if .Site.Params.global.image.enable }}
@@ -22,13 +22,12 @@
     </main>
     <!-- end content -->
 
-    {{ partial "contact-form.html" . }}
-
     {{ partial "section-subscribe.html" . }}
 
     <a class="top" href="#top" aria-label="{{ if eq .Lang "es" }}Volver arriba{{ else }}Back to top{{ end }}"><span aria-hidden="true">↑</span></a>
 
     {{ partial "footer.html" . }}
+    {{ partial "cookie-preferences.html" . }}
 
     {{ partial "javascripts.html" . }}
 
