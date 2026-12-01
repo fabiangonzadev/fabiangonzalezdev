@@ -234,18 +234,13 @@ link = "https://x.com/fabiangonzadev"
 
 [[params.social]]
 icon = "ion-logo-github"
-name = "Github"
+name = "GitHub"
 link = "https://github.com/fabiangonzadev"
 
 # [[params.social]]
 #  icon = "ion-logo-pinterest"
 #  name = "Pinterest"
 #   link = "https://pinterest.com"
-
-[[params.social]]
-icon = "ion-logo-codepen"
-name = "Codepen"
-link = "https://codepen.io/fabiangonzalezdev"
 
 # [[params.social]]
 #  icon = "ion-logo-vimeo"
@@ -254,7 +249,7 @@ link = "https://codepen.io/fabiangonzalezdev"
 
 [[params.social]]
 icon = "ion-logo-youtube"
-name = "Youtube"
+name = "YouTube"
 link = "https://www.youtube.com/@fabiangonzadev"
 
 # Example of adding a new link to the footer section:

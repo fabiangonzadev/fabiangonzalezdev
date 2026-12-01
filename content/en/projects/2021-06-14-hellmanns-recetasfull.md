@@ -1,29 +1,17 @@
----
-title: Hellmann's Selector de recetas - Página Oficial Argentina
-date: 2018-06-14 07:30:35 +0300
-subtitle: Desarrollo Web
-description: Cliente - Uniliver
-image: '/images/portfolio/hellmanns-recetas.webp'
----
+{
+  "title": "Hellmann’s — Recipe Finder",
+  "date": "2018-06-14 07:30:35 +0300",
+  "subtitle": "Web development",
+  "description": "Design and development of a web app that suggests recipes on the Hellmann’s Argentina website.",
+  "image": "/images/portfolio/hellmanns-recetas.webp"
+}
 
-<div class="block-header inner-sm" style="margin-top: 1.5em; margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Descripción</h2>
-</div>
+Design and development of a web app that suggests recipes on the Hellmann’s Argentina website.
 
-Programación de página web, diseño UX/UI y desarrollo de página de e-commerce. Webapp para la página oficial de Hellmann's Selector de recetas Argentina (mantenimiento de código, agregado de recetas y productos). La web app genera una receta según 
+## Technologies
 
-<div class="block-header inner-sm" style="margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Tecnologías usadas</h2>
-</div>
+WordPress, JavaScript, HTML and CSS.
 
- Acá dejo una lista
+## Archived screenshot
 
-- HTML
-- CSS
-- Javascript
-- Wordpress
-
-<div class="block-header inner-sm" style="margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Screenshot Completo:</h2>
-</div>
-  <img loading="lazy"  width="100%" height="100%" src="/images/portfolio/hellmanns-recetasfull.webp">
+![Archived screenshot — Hellmann’s — Recipe Finder](</images/portfolio/hellmanns-recetasfull.webp>)

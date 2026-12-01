@@ -1,64 +1,36 @@
-/* Social */
+/* Social links */
 .social {
-  text-align: center;
-
   .social__list {
     display: flex;
     justify-content: center;
-    align-items: center;
     flex-wrap: wrap;
-  }
-
-  .social__item {
-    display: inline-block;
-    margin: 0 2px;
+    gap: 8px;
+    margin: 0;
   }
 
   .social__link {
-    position: relative;
-    z-index: 1;
-    padding: 0 10px;
-    font-size: 21px;
-    line-height: 1;
+    display: inline-flex;
+    width: 96px;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    border: 1px solid rgba($primary-color, .25);
+    border-radius: 8px;
+    color: $dark;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
 
-    &:hover {
+    &:hover,
+    &:focus-visible {
+      background: $button-background-hover;
       color: $white;
-
-      &::after {
-        transform: translate3d(-50%,-50%,0) scale(1);
-      }
     }
 
-    &::after {
-      content: '';
-      display: block;
-      position: absolute;
-      z-index: -1;
-      top: 50%;
-      left: 50%;
-      transform: translate3d(-50%,-50%,0) scale(0);
-      width: 100%;
-      height: 0;
-      padding-bottom: 100%;
-      border-radius: 50%;
-      background: $primary-color;
-      transition: all .25s;
+    &:focus-visible {
+      outline: 2px solid $primary-color;
+      outline-offset: 2px;
     }
-  }
-}
-
-.social .social__link--text {
-  display: inline-block;
-  padding: 8px 10px;
-  font-size: 15px;
-
-  &:hover,
-  &:focus-visible {
-    color: $primary-color;
-    text-decoration: underline;
-  }
-
-  &::after {
-    content: none;
   }
 }

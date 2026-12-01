@@ -1,0 +1,10 @@
+version = "0.3.0-alpha.1"
+repository = "https://github.com/fabiangonzadev/RealFat32"
+
+release_url = "https://github.com/fabiangonzadev/RealFat32/releases/tag/v0.3.0-alpha.1"
+license = "MIT"
+
+[[files]]
+label = "RealFat32.exe"
+url = "https://github.com/fabiangonzadev/RealFat32/releases/download/v0.3.0-alpha.1/RealFat32.exe"
+sha256 = "730999ec62f7522ce96bbee2f8a6bbb3a6cb71b0d0a8c5c9949eb2283f239bee"

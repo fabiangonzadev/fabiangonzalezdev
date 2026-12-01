@@ -273,4 +273,18 @@
   }
 }
 
+.page-image--wide {
+  max-width: 960px;
+  margin-inline: auto;
+
+  &::after { content: none; }
+
+  img {
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
 @import '3-modules/apps';

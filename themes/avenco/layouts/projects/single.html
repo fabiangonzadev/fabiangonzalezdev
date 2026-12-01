@@ -13,21 +13,27 @@
   <div class="row">
     <div class="col col-12">
       <div class="page-image">
-        <img class="lazy" data-src="{{ .Params.Image | absURL }}" alt="{{ .Title }}">
+        <img src="{{ .Params.image | relURL }}" decoding="async" alt="{{ .Title }}">
       </div>
+      {{ if .Params.live_capture }}
+        <p>{{ cond (eq .Lang "es") "Captura del sitio público actual." "Screenshot of the current public website." }}</p>
+      {{ end }}
     </div>
   </div>
   {{ end }}
 
   <div class="project-content">
     {{ .Content }}
+    {{ with .Params.website }}
+      <p><a href="{{ . }}">{{ cond (eq $.Lang "es") "Visitar sitio web" "Visit website" }}</a></p>
+    {{ end }}
   </div>
 
   {{ if .PrevInSection }}
   <div class="project__navigation">
     <a class="project__prev" href="{{ .PrevInSection.Permalink }}">
       <div class="project__box">
-        <span class="project__nav__info">Next Project</span>
+        <span class="project__nav__info">{{ cond (eq .Lang "es") "Siguiente proyecto" "Next project" }}</span>
         <h2 class="project__nav__title">{{ .PrevInSection.Title }}<i class="ion ion-md-arrow-round-forward arrow-right"></i></h2>
       </div>
     </a>

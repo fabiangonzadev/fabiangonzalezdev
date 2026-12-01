@@ -43,3 +43,13 @@
   from = "/apps/deviceimporter"
   to = "/en/apps/deviceimporter/"
   status = 301
+
+[[redirects]]
+  from = "/apps/realfat32"
+  to = "/en/apps/realfat32/"
+  status = 301
+
+[[redirects]]
+  from = "/apps/ubotw"
+  to = "/en/apps/ubotw/"
+  status = 301

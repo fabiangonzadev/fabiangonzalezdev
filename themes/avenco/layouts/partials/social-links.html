@@ -1,14 +1,14 @@
 {{ if .Site.Params.social }}
 {{ with .Site.Params.social }}
-<div class="social">
+<nav class="social" aria-label="{{ cond (eq $.Lang "es") "Redes sociales" "Social media" }}">
   <ul class="social__list list-reset">
     {{ range . }}
     <li class="social__item">
-      <a class="social__link{{ if not .icon }} social__link--text{{ end }}" href="{{ .link }}" target="_blank" rel="noopener"
-        aria-label="{{ .name }}">{{ with .icon }}<i class="ion {{ . }}" aria-hidden="true"></i>{{ else }}{{ .name }}{{ end }}</a>
+      <a class="social__link" href="{{ .link }}" target="_blank" rel="noopener"
+        aria-label="{{ .name }}">{{ .name }}</a>
     </li>
     {{ end }}
   </ul>
-</div>
+</nav>
 {{ end }}
 {{ end }}

@@ -1,8 +1,9 @@
 {{ define "main" }}
 {{ $spanish := eq .Lang "es" }}
-{{ $release := site.Data.device_importer }}
-{{ $label := cond $spanish "Descargar para Mac" "Download for Mac" }}
-{{ $platform := cond $spanish "macOS 12 o posterior · Apple silicon · ZIP de prueba" "macOS 12 or later · Apple silicon · Preview ZIP" }}
+{{ $release := index site.Data.app_releases .Params.release }}
+{{ $previewZip := eq .Params.release "device_importer" }}
+{{ $label := .Params.download_label | default (cond $spanish "Descargar para Mac" "Download for Mac") }}
+{{ $platform := .Params.platform | default (cond $spanish "macOS 12 o posterior · Apple silicon · ZIP de prueba" "macOS 12 or later · Apple silicon · Preview ZIP") }}
 <section class="app-detail__hero">
   <div class="container app-detail__hero-grid">
     <div>
@@ -11,8 +12,8 @@
       <a class="button button--primary app-detail__download" href="#download">{{ $label }}</a>
       <p class="app-detail__compatibility">{{ $platform }}</p>
     </div>
-    <img class="app-detail__window" src="{{ .Params.image | relURL }}" width="1040" height="808" fetchpriority="high"
-      alt="{{ if $spanish }}Ventana de Device Importer con cuatro archivos de prueba y dos seleccionados{{ else }}Device Importer window with four sample files and two selected{{ end }}">
+    <img class="app-detail__window" src="{{ .Params.image | relURL }}" width="{{ .Params.image_width | default 1040 }}" height="{{ .Params.image_height | default 808 }}" fetchpriority="high"
+      alt="{{ .Params.image_alt | default .Title }}">
   </div>
 </section>
 
@@ -55,8 +56,32 @@
   <section id="download" class="app-detail__section app-detail__installation" aria-labelledby="app-download">
     <h2 id="app-download">{{ if $spanish }}Descarga e instalación{{ else }}Download and install{{ end }}</h2>
     <p>{{ $platform }} · v{{ $release.version }}</p>
-    <a class="button button--primary app-detail__download" href="{{ $release.download | relURL }}" download>{{ if $spanish }}Descargar ZIP de prueba{{ else }}Download preview ZIP{{ end }}</a>
-    <div class="app-detail__checksum"><strong>SHA-256</strong> <code>{{ $release.sha256 }}</code></div>
+    <ul class="app-detail__files list-reset">
+      {{ range $release.files }}
+      <li>
+        <a class="button button--primary app-detail__download" href="{{ .url | relURL }}"{{ if $previewZip }} download{{ end }}>{{ if $previewZip }}{{ cond $spanish "Descargar ZIP de prueba" "Download preview ZIP" }}{{ else }}{{ cond $spanish "Descargar" "Download" }} {{ .label }}{{ end }}</a>
+        {{ with .sha256 }}
+          <div class="app-detail__checksum"><strong>SHA-256</strong> <code>{{ . }}</code></div>
+        {{ end }}
+        {{ with .checksum_url }}
+          <a class="app-detail__file-link" href="{{ . }}">{{ cond $spanish "Ver SHA-256" "View SHA-256" }}</a>
+        {{ end }}
+      </li>
+      {{ end }}
+    </ul>
+    <div class="app-detail__repository">
+      {{ with $release.license }}
+        <p>{{ cond $spanish "Código abierto con licencia" "Open source under the" }} {{ . }}{{ if not $spanish }} license{{ end }}.</p>
+      {{ else }}
+        {{ if $release.private }}
+          <p>{{ cond $spanish "El repositorio y el pre-release de GitHub requieren acceso. El ZIP de prueba de este sitio se puede descargar públicamente." "The GitHub repository and pre-release require access. The preview ZIP on this site is available to download publicly." }}</p>
+        {{ end }}
+      {{ end }}
+      <ul class="list-reset">
+        <li><a href="{{ $release.repository }}">{{ cond $spanish "Repositorio en GitHub" "GitHub repository" }}</a></li>
+        <li><a href="{{ $release.release_url }}">{{ cond $spanish "Último release en GitHub" "Latest release on GitHub" }}</a></li>
+      </ul>
+    </div>
     <div class="app-detail__notes">{{ .Content }}</div>
   </section>
 </div>

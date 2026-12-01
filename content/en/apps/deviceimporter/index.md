@@ -4,6 +4,9 @@ description: Preview and copy original iPhone photos and videos to a folder on y
 subtitle: Native macOS app
 image: /images/apps/deviceimporter/seleccion-codex.png
 translationKey: device-importer
+release: device_importer
+weight: 30
+image_alt: Device Importer window with four sample files and two selected
 flow:
   title: From iPhone to folder
   steps:

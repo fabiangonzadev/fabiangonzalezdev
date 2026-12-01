@@ -5,8 +5,8 @@
     <p class="page-description">{{ .Description }}</p>
   </div>
   <div class="row">
-    {{ range .RegularPages.ByTitle }}
-      {{ partial "app-project-card.html" . }}
+    {{ range .RegularPages.ByWeight }}
+      {{ partial "project-card.html" . }}
     {{ end }}
   </div>
 </div>

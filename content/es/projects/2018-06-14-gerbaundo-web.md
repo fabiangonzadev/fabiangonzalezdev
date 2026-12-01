@@ -1,29 +1,17 @@
----
-title: Gerbaundo Hermanos Web
-date: 2018-06-14 07:30:35 +0300
-subtitle: Desarrollo Web
-description: Cliente - Gerbaundo
-image: '/images/portfolio/gerbaundo.webp'
----
+{
+  "title": "Gerbaundo Hermanos",
+  "date": "2018-06-14 07:30:35 +0300",
+  "subtitle": "Desarrollo web",
+  "description": "Diseño UX/UI y desarrollo de un sitio comercial para tractores y maquinaria agrícola.",
+  "image": "/images/portfolio/gerbaundo.webp"
+}
 
-<div class="block-header inner-sm" style="margin-top: 1.5em; margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Descripción</h2>
-</div>
+Diseño UX/UI y desarrollo de un sitio comercial para tractores y maquinaria agrícola.
 
-Programación de página web, diseño UX/UI y desarrollo de página de e-commerce. Página de ventas de tractores y maquinaria pesada para siembra.
+## Tecnologías
 
-<div class="block-header inner-sm" style="margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Tecnologías usadas</h2>
-</div>
+WordPress, JavaScript, HTML y CSS.
 
- Acá dejo una lista
+## Captura de archivo
 
-- HTML
-- CSS
-- Javascript
-- Wordpress
-
-<div class="block-header inner-sm" style="margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Screenshot Completo:</h2>
-</div>
-  <img loading="lazy"  width="100%" height="100%" src="/images/portfolio/gerbaundofull.webp">
+![Captura de archivo — Gerbaundo Hermanos](</images/portfolio/gerbaundofull.webp>)

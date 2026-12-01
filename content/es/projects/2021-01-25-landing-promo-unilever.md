@@ -1,37 +1,13 @@
----
-title: Landing Promo Unilever
-date: 2021-09-14 07:30:35 +0300
-subtitle: Trabajo junto a Oliver Argentina
-description: Cliente - Oliver
-image: '/images/portfolio/shocase.webp'
----
+{
+  "title": "Unilever — Portal de promociones",
+  "date": "2021-09-14 07:30:35 +0300",
+  "subtitle": "Desarrollo web",
+  "description": "Sitio de una página para encontrar las promociones de las marcas de Unilever difundidas por televisión, publicidad y redes sociales. Trabajo con Oliver Argentina (Ustudio).",
+  "image": "/images/portfolio/shocase.webp"
+}
 
-<!-- <div class="gallery-box">
-  <div class="gallery">
-     <img loading="lazy"  width="100%" height="100%" src="/assets/img/project-5.webp" alt="Project">
-     <img loading="lazy"  width="100%" height="100%" src="/assets/img/project-8.webp" alt="Project">
-     <img loading="lazy"  width="100%" height="100%" src="/assets/img/project-7.webp" alt="Project">
-  </div>
-  <em>Projects / <a href="https://unsplash.com/" target="_blank">Unsplash</a></em>
-</div> -->
+Sitio de una página para encontrar las promociones de las marcas de Unilever difundidas por televisión, publicidad y redes sociales. Trabajo con Oliver Argentina (Ustudio).
 
-<div class="block-header inner-sm" style="margin-top: 1.5em; margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Descripción</h2>
-</div>
+## Tecnologías
 
-Landing creada para las promociones vigentes en Unilever. Allí se alojan y muestran todas los datacaptures que fui creando para diversas marcas conglomerados. Esta OnePage Landing sirve para poder catalogar las promociones que serán accesibles mediante promociones en TV, banners, anuncios en la calle y diversas redes sociales
-Trabajo realizado junto con el equipo de Oliver Argentina (Ustudio).
-
-<div class="block-header inner-sm" style="margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Tecnologías usadas</h2>
-</div>
-
-Si bien no serán todas las tecnologías usadas (porque son muchas más). Acá dejo una lista
-
-
-- ReactJS
-- HTML
-- CSS
-- Javascript
-- NPM
-- NodeJS
+React, JavaScript, HTML y CSS.

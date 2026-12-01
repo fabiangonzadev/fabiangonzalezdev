@@ -4,6 +4,9 @@ description: Previsualizá y copiá fotos y videos originales del iPhone por USB
 subtitle: App nativa para macOS
 image: /images/apps/deviceimporter/seleccion-codex.png
 translationKey: device-importer
+release: device_importer
+weight: 30
+image_alt: Ventana de Device Importer con cuatro archivos de prueba y dos seleccionados
 flow:
   title: Del iPhone a tu carpeta
   steps:

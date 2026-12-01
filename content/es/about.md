@@ -1,89 +1,60 @@
 ---
-title: Sobre Mí
-image: '/images/fabian-gonzalez.jpg'
+title: Sobre mí
+description: Fabian Gonzalez, líder técnico de Adobe Experience Manager y desarrollador full stack. Experiencia en Activia, Profuturo, JennAir, Keysight, QuidelOrtho y Unilever.
+image: /images/fabian-gonzalez-about.webp
+image_alt: Fabian Gonzalez de camisa celeste, en un retrato horizontal
+image_width: 1080
+image_height: 607
 translationKey: about
-portrait: true
 ---
+Soy **Fabian Gonzalez**, ingeniero de software y líder técnico especializado en Adobe Experience Manager (AEM) y desarrollo full stack. Trabajo desde Buenos Aires con equipos distribuidos. Llevo más de diez años en desarrollo web y hoy lidero el trabajo de AEM para **Activia Estados Unidos y Canadá**, en el programa global de Danone con Baufest.
 
-# Sobre Mí
+Trabajo desde la arquitectura y el desarrollo de componentes hasta la publicación y el mantenimiento. Me enfoco en accesibilidad, rendimiento, SEO técnico y en que los equipos de contenido puedan operar las plataformas con autonomía.
 
-Hola, mi nombre es **Fabián González**, y soy un **Ingeniero de Software Senior** especializado en **Desarrollo Full-Stack, AEM, ReactJS, E-commerce e Integración de IA**. Mi formación en **Diseño Gráfico** e **Informática** me permite crear soluciones digitales que son tanto visualmente atractivas como altamente funcionales.
+## Experiencia
 
-Tengo una gran pasión por la **tecnología, la resolución de problemas y el aprendizaje continuo**. A lo largo de los años, he desarrollado **plataformas web escalables, integrado IA en flujos de trabajo digitales y optimizado SEO para grandes marcas**.
+### Baufest / Danone · Líder técnico de AEM
 
-Además, enseño programación a través de mis **cursos de desarrollo web**, que abarcan **HTML, CSS3, JavaScript y tecnologías AEM**.
+**2025–actualidad.** Lidero la entrega para los sitios de [Activia Estados Unidos](/es/projects/activia-us/) y [Activia Canadá](/es/projects/activia-canada/) en AEM as a Cloud Service. Coordino un equipo distribuido y trabajo en arquitectura, plantillas, componentes reutilizables, flujos de publicación y pipelines de frontend. También defino criterios técnicos de accesibilidad, SEO y rendimiento.
 
-No dudes en contactarme por correo electrónico en **[fabiangonzalezdev@gmail.com](mailto:fabiangonzalezdev@gmail.com)** o conectarte conmigo en **[LinkedIn](https://www.linkedin.com/in/fabiangonzalezdev/)**.  
-También puedes seguirme en **[X](https://x.com/fabiangonzadev)** y explorar mis proyectos en **[GitHub](https://github.com/fabiangonzadev)**.
+### Profuturo México · Desarrollador frontend de AEM
 
-## **Experiencia Profesional**
+**2025.** Desarrollé componentes personalizados con Webpack para [Profuturo México](/es/projects/profuturo/), cuyo sitio está implementado íntegramente en Adobe Experience Manager. Trabajé en accesibilidad, rendimiento y mantenimiento del frontend.
 
-### **Instructor de Adobe Cloud – Platzi / Colgate & Palmolive**  
-📅 **Mayo 2024 - Diciembre 2024**  
-📍 **Remoto**  
+### Whirlpool · Desarrollador full stack de AEM
 
-- Capacitación a los equipos de **Colgate y Palmolive** en la migración de **AEM 6.5 a Adobe Cloud**.  
-- Impartición de **cursos avanzados** sobre **flujos de trabajo en AEM, desarrollo de componentes e integraciones con APIs**.  
-- Diseño de estrategias de **automatización con Workfront Fusion** para optimización de flujos de contenido.  
+**2024–2025.** Trabajé en [JennAir](/es/projects/jennair/) para Whirlpool. Desarrollé componentes modulares con HTL, Sling Models, Java y React. Integré Workfront Fusion y APIs externas para automatizar flujos de trabajo.
 
-🔹 **Habilidades Clave:** Adobe AEM (Sling, CRX, OSGi), Adobe Cloud Services, Diseño de Workflows, Integración de APIs.
+### Platzi · Instructor de AEM Cloud
 
-### **Desarrollador Full Stack AEM – Whirlpool (EE.UU.)**  
-📅 **Mayo 2024 - Enero 2025**  
-📍 **Remoto**  
+**2024.** Capacité a equipos de Colgate y Palmolive en el paso de AEM 6.5 a AEM as a Cloud Service. La formación cubrió desarrollo de componentes, flujos de trabajo e integraciones.
 
-- Desarrollo y mantenimiento de **componentes en ReactJS y Java** para la plataforma digital de Whirlpool.  
-- Integración de **AEM-Workfront Fusion** para mejorar la eficiencia del flujo de contenido.  
+### DEPT® · Ingeniero de software sénior
 
-🔹 **Stack Tecnológico:** Adobe Experience Manager (CMS), ReactJS, Java, Sling, CRX, OSGi, Adobe Cloud.
+Trabajé en los sitios de [Keysight](/es/projects/keysight/) y [Ortho Clinical Diagnostics, hoy QuidelOrtho](/es/projects/quidelortho/). Desarrollé y mantuve funcionalidades en AEM, colaboré en pipelines de CI/CD y acompañé a desarrolladores junior.
 
-### **Ingeniero de Software Senior – DEPT® (Keysight & Ortho Clinical Site)**  
-📅 **Julio 2021 - Mayo 2024**  
-📍 **Remoto**  
+### OLIVER / Ustudio · Desarrollador web sénior para Unilever LATAM
 
-- Mantenimiento y desarrollo de **sitios web en AEM** para **Keysight y Ortho Clinical Site** en **20+ países**.  
-- Diseño de nuevos **estándares de UX/UI** e implementación en múltiples plataformas.  
-- Integración de **flujos de automatización con Adobe Workfront** para optimizar la entrega de contenido.  
+**2019–2022.** Desarrollé y mantuve sitios y campañas para distintos mercados de Latinoamérica. Entre los trabajos publicados en el portfolio están el [portal de promociones de Unilever](/es/projects/2021-01-25-landing-promo-unilever/), el [selector de recetas de Hellmann’s](/es/projects/2021-06-14-hellmanns-recetasfull/) y [Cif Bioactive](/es/projects/2021-04-25-cif-bioactive/). También trabajé con marcas como Knorr, TRESemmé, Rexona, Sedal y Savora.
 
-🔹 **Stack Tecnológico:** Adobe Experience Manager, ReactJS, Java, Workfront Fusion.
+### First Century Bank y desarrollo independiente
 
-### **Ingeniero de Software Senior – OLIVER (Unilever)**  
-📅 **Septiembre 2019 - Mayo 2022**  
-📍 **Buenos Aires, Argentina**  
+Trabajé en el frontend del sitio de [First Century Bank](/es/projects/first-century-bank/) con AEM, React y Node.js. Como desarrollador independiente en [PoligonTek](/es/projects/poligontek/), también hice sitios, integraciones y soluciones para comercio electrónico.
 
-- Desarrollo y mantenimiento de los **sitios web de marca de Unilever** en América Latina.  
-- Creación de **aplicaciones front-end y back-end**, asegurando alto rendimiento y optimización SEO.  
-- Desarrollo de **plataformas de e-commerce, landing pages y aplicaciones web** para marcas líderes.  
-- Integración de **Adobe Experience Manager (AEM), WordPress y Contentful** en el flujo de trabajo de Unilever.  
+## Proyectos propios
 
-🔹 **Clientes Clave:** **Sedal, TRESemmé, Savora, Hellmann’s, Knorr, OMO**  
-🔹 **Stack Tecnológico:** HTML5, CSS3, JavaScript, PHP, MySQL, ReactJS, NodeJS, SASS, Bitbucket, AEM.
+- [Device Importer](/es/apps/deviceimporter/) copia fotos y videos originales del iPhone a una carpeta en macOS por USB.
+- [RealFat32](/es/apps/realfat32/) es una utilidad portable para Windows que formatea unidades compatibles en FAT32.
+- [U-BOTW Save Manager](/es/apps/ubotw/) convierte respaldos de partidas entre Wii U y Nintendo Switch sin conexión.
 
-### **Desarrollador Web Frontend AEM – First Century Bank**  
-📅 **Mayo 2020 - Agosto 2022**  
-📍 **Remoto**  
+## Herramientas y formación
 
-- Desarrollo y optimización del sitio web de **First Century Bank** con **ReactJS, NodeJS y AEM**.  
-- Enfoque en **optimización de rendimiento, seguridad y SEO** para servicios bancarios.  
+- **AEM y backend:** AEM Sites, AEM as a Cloud Service, Java, HTL, Sling Models, OSGi y APIs REST.
+- **Frontend:** JavaScript, TypeScript, React, Next.js, Node.js, Webpack, HTML y CSS.
+- **Integración y entrega:** Adobe Workfront Fusion, GitHub Actions, CI/CD, AWS y Azure.
+- **Formación:** Ciencias de la Computación en la Universidad Nacional de General Sarmiento. Desarrollo web full stack, React, JavaScript y Node.js en la UTN.
+- **Idiomas:** español nativo e inglés avanzado.
 
-🔹 **Stack Tecnológico:** AEM, ReactJS, NodeJS, SASS, PHP, MySQL, Postman.
+## Contacto
 
-### **Desarrollador Web Full-Stack Freelance**  
-📅 **Enero 2010 - Presente**  
-📍 **Remoto**  
-
-- Diseño y desarrollo de **soluciones CMS personalizadas**, **plataformas de e-commerce** y optimización de landing pages.  
-- Implementación de **estrategias SEO** para mejorar la visibilidad y conversión.  
-- Especialización en **Adobe Experience Manager (AEM), WordPress, Drupal y Joomla**.  
-
-🔹 **Stack Tecnológico:** WordPress, AEM, Drupal, Joomla, PHP, MySQL, HTML, CSS, JavaScript.
-
----
-
-## **Contacto**
-Si buscas un **experto en desarrollo web** o **consultor en AEM, SEO y e-commerce**, contáctame:
-
-📩 **Email:** [fabiangonzalezdev@gmail.com](mailto:fabiangonzalezdev@gmail.com)  
-🔗 **LinkedIn:** [linkedin.com/in/fabiangonzalezdev](https://www.linkedin.com/in/fabiangonzalezdev/)  
-🐦 **X:** [@fabiangonzadev](https://x.com/fabiangonzadev)\
-💻 **GitHub:** [Ver mis proyectos](https://github.com/fabiangonzadev/)
+[LinkedIn](https://www.linkedin.com/in/fabiangonzalezdev/) · [GitHub](https://github.com/fabiangonzadev) · [Correo](mailto:fabiangonzalezdev@gmail.com) · [WhatsApp](https://wa.me/5491138491425)

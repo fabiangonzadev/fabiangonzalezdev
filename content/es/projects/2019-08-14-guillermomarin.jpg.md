@@ -1,24 +1,13 @@
----
-title: Guillermo Marín - Página Oficial Argentina
-date: 2018-06-14 07:30:35 +0300
-subtitle: Desarrollo Web
-description: Cliente - Uniliver
-image: '/images/portfolio/guillermomarin.webp'
----
+{
+  "title": "Guillermo Marín",
+  "date": "2018-06-14 07:30:35 +0300",
+  "subtitle": "Desarrollo web",
+  "description": "Diseño UX/UI, desarrollo y mantenimiento del sitio oficial de Guillermo Marín.",
+  "image": "/images/portfolio/guillermomarin.webp"
+}
 
-<div class="block-header inner-sm" style="margin-top: 1.5em; margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Descripción</h2>
-</div>
+Diseño UX/UI, desarrollo y mantenimiento del sitio oficial de Guillermo Marín.
 
-Programación de página web, diseño UX/UI y desarrollo de página de e-commerce. Página de oficial de Guillermo Marín Argentina (mantenimiento de código, agregado de recetas y productos)
+## Tecnologías
 
-<div class="block-header inner-sm" style="margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Tecnologías usadas</h2>
-</div>
-
- Acá dejo una lista
-
-- HTML
-- CSS
-- Javascript
-- Wordpress
+WordPress, JavaScript, HTML y CSS.

@@ -1,0 +1,8 @@
+version = "1.0"
+repository = "https://github.com/fabiangonzadev/deviceimporter"
+release_url = "https://github.com/fabiangonzadev/deviceimporter/releases/tag/v1.0-preview"
+private = true
+
+[[files]]
+url = "/downloads/device-importer-1.0-macos-arm64-preview.zip"
+sha256 = "f666b77fb1da6a523cf644197c4a52d46a8fd55270666124721b18dd637ec3d3"

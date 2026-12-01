@@ -73,7 +73,11 @@
 <div class="container">
   <div class="row">
     <div class="col col-12">
-      {{ if .Params.portrait }}
+      {{ if and .Params.image_width .Params.image_height }}
+        <div class="page-image page-image--wide">
+          <img src="{{ .Params.image | relURL }}" width="{{ .Params.image_width }}" height="{{ .Params.image_height }}" alt="{{ .Params.image_alt | default .Title }}" fetchpriority="high">
+        </div>
+      {{ else if .Params.portrait }}
         <div class="page-image page-image--portrait">
           <img src="{{ .Params.Image | relURL }}" width="800" height="800" alt="{{ .Site.Params.author.author__name }}">
         </div>

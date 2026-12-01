@@ -1,29 +1,17 @@
----
-title: Yerbanova - Página Oficial Argentina
-date: 2018-08-14 07:30:35 +0300
-subtitle: Desarrollo Web
-description: Cliente - Yerbanova
-image: '/images/portfolio/yerbanova.webp'
----
+{
+  "title": "Yerbanova",
+  "date": "2018-08-14 07:30:35 +0300",
+  "subtitle": "Desarrollo web",
+  "description": "Diseño UX/UI, desarrollo y mantenimiento del sitio de Yerbanova, incluidas actualizaciones de contenido y productos.",
+  "image": "/images/portfolio/yerbanova.webp"
+}
 
-<div class="block-header inner-sm" style="margin-top: 1.5em; margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Descripción</h2>
-</div>
+Diseño UX/UI, desarrollo y mantenimiento del sitio de Yerbanova, incluidas actualizaciones de contenido y productos.
 
-Programación de página web, diseño UX/UI y desarrollo de página de e-commerce. Página de oficial de Yerbanova Argentina (mantenimiento de código, agregado de recetas y productos)
+## Tecnologías
 
-<div class="block-header inner-sm" style="margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Tecnologías usadas</h2>
-</div>
+WordPress, JavaScript, HTML y CSS.
 
- Acá dejo una lista
+## Captura de archivo
 
-- HTML
-- CSS
-- Javascript
-- Wordpress
-
-<div class="block-header inner-sm" style="margin-bottom: 1.5em">
-  <h2 class="block-title line-top">Screenshot Completo:</h2>
-</div>
-  <img loading="lazy"  width="100%" height="100%" src="/images/portfolio/yerbanovafull.webp">
+![Captura de archivo — Yerbanova](</images/portfolio/yerbanovafull.webp>)

@@ -125,3 +125,30 @@
   .app-detail__steps,
   .app-detail__gallery { grid-template-columns: 1fr; }
 }
+
+.app-detail__files {
+  display: grid;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.app-detail__file-link {
+  display: inline-block;
+  margin-left: 12px;
+  text-decoration: underline;
+}
+
+.app-detail__repository {
+  margin-top: 24px;
+
+  p { margin: 0 0 12px; }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin: 0;
+  }
+
+  a { text-decoration: underline; }
+}

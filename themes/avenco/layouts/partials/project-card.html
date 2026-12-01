@@ -1,0 +1,15 @@
+<article class="project col col-4 col-d-6 col-t-12">
+  <a href="{{ .RelPermalink }}" class="project__content">
+    <span class="project__image" aria-hidden="true">
+      {{ with .Params.image }}
+        <img loading="lazy" decoding="async" src="{{ . | relURL }}" alt="">
+      {{ end }}
+    </span>
+    <div class="project__info">
+      <h3 class="project__title">{{ .Title }}</h3>
+      {{ with .Params.subtitle }}
+        <span class="project__subtitle">{{ . }}</span>
+      {{ end }}
+    </div>
+  </a>
+</article>

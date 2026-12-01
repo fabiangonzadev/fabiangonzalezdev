@@ -1,4 +1,4 @@
 ---
-title: My works
-description: Web development, Graphic design, WebApps creation. My work for different brands and companies
+title: Portfolio
+description: Websites, digital campaigns and desktop apps for clients and personal projects.
 ---
