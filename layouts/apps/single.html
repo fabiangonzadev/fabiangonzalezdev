@@ -1,0 +1,63 @@
+{{ define "main" }}
+{{ $spanish := eq .Lang "es" }}
+{{ $release := site.Data.device_importer }}
+{{ $label := cond $spanish "Descargar para Mac" "Download for Mac" }}
+{{ $platform := cond $spanish "macOS 12 o posterior · Apple silicon · ZIP de prueba" "macOS 12 or later · Apple silicon · Preview ZIP" }}
+<section class="app-detail__hero">
+  <div class="container app-detail__hero-grid">
+    <div>
+      <h1>{{ .Title }}</h1>
+      <p class="app-detail__lead">{{ .Description }}</p>
+      <a class="button button--primary app-detail__download" href="#download">{{ $label }}</a>
+      <p class="app-detail__compatibility">{{ $platform }}</p>
+    </div>
+    <img class="app-detail__window" src="{{ .Params.image | relURL }}" width="1040" height="808" fetchpriority="high"
+      alt="{{ if $spanish }}Ventana de Device Importer con cuatro archivos de prueba y dos seleccionados{{ else }}Device Importer window with four sample files and two selected{{ end }}">
+  </div>
+</section>
+
+<div class="container app-detail__body">
+  {{ with .Params.flow }}
+  <section class="app-detail__section" aria-labelledby="app-flow">
+    <h2 id="app-flow">{{ .title }}</h2>
+    <ol class="app-detail__steps list-reset">
+      {{ range $i, $step := .steps }}
+      <li>
+        <span class="app-detail__step-number" aria-hidden="true">{{ add $i 1 }}</span>
+        <div><h3>{{ $step.title }}</h3><p>{{ $step.text }}</p></div>
+      </li>
+      {{ end }}
+    </ol>
+  </section>
+  {{ end }}
+
+  {{ with .Params.gallery }}
+  <section class="app-detail__section" aria-labelledby="app-gallery">
+    <h2 id="app-gallery">{{ .title }}</h2>
+    <p>{{ .caption }}</p>
+    <div class="app-detail__gallery">
+      <figure>
+        <a href="{{ "images/apps/deviceimporter/vista-previa-codex.png" | relURL }}">
+          <img src="{{ "images/apps/deviceimporter/vista-previa-codex.png" | relURL }}" width="672" height="680" loading="lazy" decoding="async" alt="{{ .preview }}">
+        </a>
+        <figcaption>{{ .preview }}</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ "images/apps/deviceimporter/copia-verificada-codex.png" | relURL }}">
+          <img src="{{ "images/apps/deviceimporter/copia-verificada-codex.png" | relURL }}" width="1040" height="808" loading="lazy" decoding="async" alt="{{ .receipt }}">
+        </a>
+        <figcaption>{{ .receipt }}</figcaption>
+      </figure>
+    </div>
+  </section>
+  {{ end }}
+
+  <section id="download" class="app-detail__section app-detail__installation" aria-labelledby="app-download">
+    <h2 id="app-download">{{ if $spanish }}Descarga e instalación{{ else }}Download and install{{ end }}</h2>
+    <p>{{ $platform }} · v{{ $release.version }}</p>
+    <a class="button button--primary app-detail__download" href="{{ $release.download | relURL }}" download>{{ if $spanish }}Descargar ZIP de prueba{{ else }}Download preview ZIP{{ end }}</a>
+    <div class="app-detail__checksum"><strong>SHA-256</strong> <code>{{ $release.sha256 }}</code></div>
+    <div class="app-detail__notes">{{ .Content }}</div>
+  </section>
+</div>
+{{ end }}

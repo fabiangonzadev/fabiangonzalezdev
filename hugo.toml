@@ -29,6 +29,11 @@ enableRobotsTXT = true
       url = "/projects/"
       weight = 2
     [[languages.en.menu.main]]
+      identifier = "apps"
+      name = "My Apps"
+      url = "/apps/"
+      weight = 3
+    [[languages.en.menu.main]]
       name = "About"
       url = "/about/"
       weight = 5
@@ -51,6 +56,11 @@ enableRobotsTXT = true
       name = "Proyectos"
       url = "/es/projects/"
       weight = 2
+    [[languages.es.menu.main]]
+      identifier = "apps"
+      name = "Mis apps"
+      url = "/apps/"
+      weight = 3
     [[languages.es.menu.main]]
       name = "Sobre mí"
       url = "/es/about/"

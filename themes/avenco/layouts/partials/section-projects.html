@@ -17,7 +17,12 @@
           </div>
 
           <div class="row">
-            {{ range (where .Site.RegularPages "Section" "projects" | first 6 ) }}
+            {{ $limit := 6 }}
+            {{ with .Site.GetPage "/apps/deviceimporter" }}
+              {{ partial "app-project-card.html" . }}
+              {{ $limit = 5 }}
+            {{ end }}
+            {{ range (where .Site.RegularPages "Section" "projects" | first $limit) }}
             <article class="project col col-4 col-d-6 col-t-12">
               <div class="project__content">
                 <a href="{{ .RelPermalink }}" class="project__image">

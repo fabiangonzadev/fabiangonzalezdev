@@ -33,3 +33,13 @@
   to = "/es/posts/"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/apps"
+  to = "/en/apps/"
+  status = 301
+
+[[redirects]]
+  from = "/apps/deviceimporter"
+  to = "/en/apps/deviceimporter/"
+  status = 301

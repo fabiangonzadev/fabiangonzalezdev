@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="container">
+  <div class="page-head">
+    <h1 class="page-title">{{ .Title }}</h1>
+    <p class="page-description">{{ .Description }}</p>
+  </div>
+  <div class="row">
+    {{ range .RegularPages.ByTitle }}
+      {{ partial "app-project-card.html" . }}
+    {{ end }}
+  </div>
+</div>
+{{ end }}

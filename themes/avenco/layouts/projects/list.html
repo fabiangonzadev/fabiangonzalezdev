@@ -14,6 +14,9 @@
 <div class="container animate">
   <div class="row">
 
+    {{ with .Site.GetPage "/apps/deviceimporter" }}
+      {{ partial "app-project-card.html" . }}
+    {{ end }}
     {{ range (where .Site.RegularPages "Section" "projects" ) }}
     <article class="project col col-4 col-d-6 col-t-12">
       <div class="project__content">
