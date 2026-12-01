@@ -12,7 +12,7 @@ Tengo una gran pasión por la **tecnología, la resolución de problemas y el ap
 Además, enseño programación a través de mis **cursos de desarrollo web**, que abarcan **HTML, CSS3, JavaScript y tecnologías AEM**.
 
 No dudes en contactarme por correo electrónico en **[fabiangonzalezdev@gmail.com](mailto:fabiangonzalezdev@gmail.com)** o conectarte conmigo en **[LinkedIn](https://www.linkedin.com/in/fabiangonzalezdev/)**.  
-También puedes seguirme en **[Twitter](https://x.com/fabgonzalezdev)** y explorar mis proyectos en **[GitHub](https://github.com)**.
+También puedes seguirme en **[X](https://x.com/fabiangonzadev)** y explorar mis proyectos en **[GitHub](https://github.com/fabiangonzalezdev)**.
 
 ## **Experiencia Profesional**
 
@@ -83,5 +83,5 @@ Si buscas un **experto en desarrollo web** o **consultor en AEM, SEO y e-commerc
 
 📩 **Email:** [fabiangonzalezdev@gmail.com](mailto:fabiangonzalezdev@gmail.com)  
 🔗 **LinkedIn:** [linkedin.com/in/fabiangonzalezdev](https://www.linkedin.com/in/fabiangonzalezdev/)  
-🐦 **X:** [Sígueme](https://x.com/fabgonzalezdev)  
+🐦 **X:** [@fabiangonzadev](https://x.com/fabiangonzadev)\
 💻 **GitHub:** [Ver mis proyectos](https://github.com/fabiangonzalezdev/)

@@ -212,9 +212,21 @@ disqusShortname = "anvodstudio-demo" # Add your shortname for Disqus Comment. Fo
 # Footer Settings
 # Social Links
 [[params.social]]
+name = "LinkedIn"
+link = "https://www.linkedin.com/in/fabiangonzalezdev/"
+
+[[params.social]]
+name = "Instagram"
+link = "https://www.instagram.com/fabiangonzadev/"
+
+[[params.social]]
+name = "TikTok"
+link = "https://www.tiktok.com/@fabiangonzadev"
+
+[[params.social]]
 icon = "ion-logo-twitter"
 name = "X"
-link = "https://x.com/fabgonzalezdev"
+link = "https://x.com/fabiangonzadev"
 
 [[params.social]]
 icon = "ion-logo-github"

@@ -46,3 +46,19 @@
     }
   }
 }
+
+.social .social__link--text {
+  display: inline-block;
+  padding: 8px 10px;
+  font-size: 15px;
+
+  &:hover,
+  &:focus-visible {
+    color: $primary-color;
+    text-decoration: underline;
+  }
+
+  &::after {
+    content: none;
+  }
+}
