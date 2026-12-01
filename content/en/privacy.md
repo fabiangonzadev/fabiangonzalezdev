@@ -1,10 +1,10 @@
 ---
 title: Privacy and cookies
-description: How Fabian Gonzalez’s portfolio uses cookies, optional analytics and external links.
+description: How Fabian Gonza’s portfolio uses cookies, optional analytics and external links.
 translationKey: privacy
 ---
 
-This portfolio is operated by Fabian Gonzalez. For privacy questions or requests about information you send me, contact [fabiangonzalezdev@gmail.com](mailto:fabiangonzalezdev@gmail.com).
+This portfolio is operated by Fabian Gonza. For privacy questions or requests about information you send me, contact [fabiangonzalezdev@gmail.com](mailto:fabiangonzalezdev@gmail.com).
 
 ## Cookies on this site
 

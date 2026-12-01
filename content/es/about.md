@@ -1,13 +1,13 @@
 ---
 title: Sobre mí
-description: Fabian Gonzalez, líder técnico de Adobe Experience Manager y desarrollador full stack. Experiencia en Activia, Profuturo, JennAir, Keysight, QuidelOrtho y Unilever.
+description: Fabian Gonza, Software Engineering Lead especializado en AEM y desarrollo full stack. Experiencia en Activia, Profuturo, JennAir, Keysight, QuidelOrtho y Unilever.
 image: /images/fabian-gonzalez-about.webp
-image_alt: Fabian Gonzalez de camisa celeste, en un retrato horizontal
+image_alt: Fabian Gonza de camisa celeste, en un retrato horizontal
 image_width: 1080
 image_height: 607
 translationKey: about
 ---
-Soy **Fabian Gonzalez**, ingeniero de software y líder técnico especializado en Adobe Experience Manager (AEM) y desarrollo full stack. Trabajo desde Buenos Aires con equipos distribuidos. Llevo más de diez años en desarrollo web y hoy lidero el trabajo de AEM para **Activia Estados Unidos y Canadá**, en el programa global de Danone con Baufest.
+Soy **Fabian Gonza**, **Software Engineering Lead** especializado en Adobe Experience Manager (AEM) y desarrollo full stack. Trabajo desde Buenos Aires con equipos distribuidos. Llevo más de diez años en desarrollo web y hoy lidero el trabajo de AEM para **Activia Estados Unidos y Canadá**, en el programa global de Danone con Baufest.
 
 Trabajo desde la arquitectura y el desarrollo de componentes hasta la publicación y el mantenimiento. Me enfoco en accesibilidad, rendimiento, SEO técnico y en que los equipos de contenido puedan operar las plataformas con autonomía.
 
@@ -57,4 +57,4 @@ Trabajé en el frontend del sitio de [First Century Bank](/es/projects/first-cen
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/fabiangonzalezdev/) · [GitHub](https://github.com/fabiangonzadev) · [Correo](mailto:fabiangonzalezdev@gmail.com) · [WhatsApp](https://wa.me/5491138491425)
+[LinkedIn](https://www.linkedin.com/in/fabiangonzalezdev/) · [GitHub](https://github.com/fabiangonzadev) · [X](https://x.com/fabiangonzadev) · [Correo](mailto:fabiangonzalezdev@gmail.com) · [WhatsApp](https://wa.me/5491138491425)

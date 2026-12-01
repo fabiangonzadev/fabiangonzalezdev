@@ -1,10 +1,10 @@
 ---
 title: Privacidad y cookies
-description: Cómo usa cookies, analíticas opcionales y enlaces externos el portfolio de Fabian Gonzalez.
+description: Cómo usa cookies, analíticas opcionales y enlaces externos el portfolio de Fabian Gonza.
 translationKey: privacy
 ---
 
-Fabian Gonzalez es el responsable de este portfolio. Por consultas de privacidad o solicitudes sobre información que me enviaste, escribime a [fabiangonzalezdev@gmail.com](mailto:fabiangonzalezdev@gmail.com).
+Fabian Gonza es el responsable de este portfolio. Por consultas de privacidad o solicitudes sobre información que me enviaste, escribime a [fabiangonzalezdev@gmail.com](mailto:fabiangonzalezdev@gmail.com).
 
 ## Cookies del sitio
 

@@ -8,10 +8,9 @@
         <div class="logo">
           <a class="logo__link" href="{{ .Site.Home.RelPermalink }}">
             {{ if .Site.Params.logo }}
-            <img class="logo__image" src="{{ .Site.Params.logo | relURL }}" width="829" height="150" alt="{{ .Site.Title }}">
-            {{ else }}
-              {{ .Site.Title }}
+            <img class="logo__image" src="{{ .Site.Params.logo | relURL }}" width="150" height="150" alt="">
             {{ end }}
+            {{ .Site.Title }}
           </a>
         </div>
 

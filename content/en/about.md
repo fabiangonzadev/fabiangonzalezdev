@@ -1,13 +1,13 @@
 ---
 title: About me
-description: Fabian Gonzalez, Adobe Experience Manager technical lead and full-stack developer. Work for Activia, Profuturo, JennAir, Keysight, QuidelOrtho and Unilever.
+description: Fabian Gonza, Software Engineering Lead specializing in AEM and full-stack development. Work for Activia, Profuturo, JennAir, Keysight, QuidelOrtho and Unilever.
 image: /images/fabian-gonzalez-about.webp
-image_alt: Landscape portrait of Fabian Gonzalez wearing a light blue shirt
+image_alt: Landscape portrait of Fabian Gonza wearing a light blue shirt
 image_width: 1080
 image_height: 607
 translationKey: about
 ---
-I’m **Fabian Gonzalez**, a software engineer and technical lead specializing in Adobe Experience Manager (AEM) and full-stack development. I work with distributed teams from Buenos Aires. I have more than ten years of web development experience and currently lead AEM work for **Activia US and Canada** on Danone’s global program with Baufest.
+I’m **Fabian Gonza**, a **Software Engineering Lead** specializing in Adobe Experience Manager (AEM) and full-stack development. I work with distributed teams from Buenos Aires. I have more than ten years of web development experience and currently lead AEM work for **Activia US and Canada** on Danone’s global program with Baufest.
 
 My work spans architecture, component development, publishing and maintenance. I focus on accessibility, performance, technical SEO and giving content teams the tools to manage their own sites.
 
@@ -57,4 +57,4 @@ I worked on the [First Century Bank](/en/projects/first-century-bank/) frontend 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/fabiangonzalezdev/) · [GitHub](https://github.com/fabiangonzadev) · [Email](mailto:fabiangonzalezdev@gmail.com) · [WhatsApp](https://wa.me/5491138491425)
+[LinkedIn](https://www.linkedin.com/in/fabiangonzalezdev/) · [GitHub](https://github.com/fabiangonzadev) · [X](https://x.com/fabiangonzadev) · [Email](mailto:fabiangonzalezdev@gmail.com) · [WhatsApp](https://wa.me/5491138491425)

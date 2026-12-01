@@ -1,6 +1,6 @@
 #-------------------------------
 # General Site Settings
-baseURL = "https://fabiangonza.dev"
+baseURL = "https://fabiangonza.dev/"
 languageCode = "en-us"
 title = "Avenco"
 
@@ -16,8 +16,8 @@ pagerSize = 6
 #paginate = 6 # Sets the number of items per page for older versions.
 
 [params]
-logo = "/images/logo.png"                                                             # You can add own logo. For example "/images/logo.png".
-description = "Software Engineer expert in AEM, HTML, CSS, JS, PHP, MySQL, ReactJS. "
+logo = "/images/logo.webp"                                                             # You can add own logo. For example "/images/logo.png".
+description = "Fabian Gonza, Software Engineering Lead specializing in AEM as a Cloud Service and full-stack development. "
 enableSearch = true
 
 [params.global.image]
@@ -93,9 +93,9 @@ cta__button__textdos = "Courses"
 #-------------------------------
 # Author Settings
 [params.author]
-author__name = "Fabian Gonzalez"
-author__title = "👋 Hello I'm Fabian Gonzalez"
-author__bio = "Software Engineer expert in AEM, HTML, CSS, JS, PHP, MySQL, ReactJS. Passionate about technology and web development 🤓."
+author__name = "Fabian Gonza"
+author__title = "👋 Hello I'm Fabian Gonza"
+author__bio = "Software Engineering Lead specializing in AEM as a Cloud Service and full-stack development. I work on accessibility and web performance."
 author__image = "/images/fabian-gonzalez.jpg"
 author__avatar = "/images/200x200.png"
 button__text = "Send me a Whatsapp"
@@ -277,7 +277,7 @@ languageCode = "en-us"
 contentDir = "content/en"
 weight = 1
 [languages.en.params]
-description = "Software Engineer expert in AEM, HTML, CSS, JS, PHP, MySQL, ReactJS."
+description = "Fabian Gonza, Software Engineering Lead specializing in AEM as a Cloud Service and full-stack development."
 [[languages.en.menu.main]]
 identifier = "projects"
 name = "Projects"
@@ -322,9 +322,9 @@ cta__button__text = "Envíame un Whatsapp"
 cta__button__url = "https://wa.me/5491138491425"
 
 [languages.es.params.author]
-author__name = "Fabian Gonzalez"
-author__title = "👋 Hola, soy Fabian Gonzalez"
-author__bio = "Ingeniero de software experto en AEM, HTML, CSS, JS, PHP, MySQL, ReactJS. Apasionado por la tecnología y el desarrollo web 🤓."
+author__name = "Fabian Gonza"
+author__title = "👋 Hola, soy Fabian Gonza"
+author__bio = "Software Engineering Lead especializado en AEM as a Cloud Service y desarrollo full stack. Trabajo en accesibilidad y rendimiento web."
 author__image = "/images/fabian-gonzalez.jpg"
 author__avatar = "/images/200x200.png"
 button__text = "Envíame un Whatsapp"

@@ -1,5 +1,5 @@
-baseURL = "https://fabiangonza.dev"
-title = "FabianGonzalezDev"
+baseURL = "https://fabiangonza.dev/"
+title = "Fabian Gonza"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
 disableDefaultLanguageRedirect = true
@@ -22,7 +22,7 @@ enableRobotsTXT = true
     contentDir = "content/en"
     weight = 1
     [languages.en.params]
-      description = "Software Engineer expert in AEM, HTML, CSS, JS, PHP, MySQL, ReactJS."
+      description = "Fabian Gonza, Software Engineering Lead specializing in AEM as a Cloud Service, full-stack development, accessibility and web performance."
     [[languages.en.menu.main]]
       identifier = "projects"
       name = "Projects"
@@ -50,7 +50,7 @@ enableRobotsTXT = true
     contentDir = "content/es"
     weight = 2
     [languages.es.params]
-      description = "Ingeniero de software experto en AEM, HTML, CSS, JS, PHP, MySQL, ReactJS."
+      description = "Fabian Gonza, Software Engineering Lead especializado en AEM as a Cloud Service, desarrollo full stack, accesibilidad y rendimiento web."
     [[languages.es.menu.main]]
       identifier = "projects"
       name = "Proyectos"
