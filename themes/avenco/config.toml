@@ -220,6 +220,10 @@ name = "Instagram"
 link = "https://www.instagram.com/fabiangonzadev/"
 
 [[params.social]]
+name = "Facebook"
+link = "https://www.facebook.com/profile.php?id=61596919178382"
+
+[[params.social]]
 name = "TikTok"
 link = "https://www.tiktok.com/@fabiangonzadev"
 
