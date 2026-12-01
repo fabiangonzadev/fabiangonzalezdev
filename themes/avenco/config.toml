@@ -255,7 +255,7 @@ link = "https://codepen.io/fabiangonzalezdev"
 [[params.social]]
 icon = "ion-logo-youtube"
 name = "Youtube"
-link = "https://www.youtube.com/@fabiangonzalezdev"
+link = "https://www.youtube.com/@fabiangonzadev"
 
 # Example of adding a new link to the footer section:
 # [[params.social]]
