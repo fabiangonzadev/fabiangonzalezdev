@@ -1,2 +1,12 @@
-<!-- Redirect to homepage -->
-<script>window.location.replace("{{ site.BaseURL | relLangURL }}");</script>
+{{ define "main" }}
+<div class="container">
+  <div class="page-head">
+    <h1 class="page-title">{{ if eq .Lang "es" }}Etiquetas{{ else }}Tags{{ end }}</h1>
+  </div>
+  <ul>
+    {{ range .Pages.ByTitle }}
+      <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}

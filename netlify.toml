@@ -21,3 +21,15 @@
   from = "/sitemaps.xml"
   to = "/sitemap.xml"
   status = 301
+
+[[redirects]]
+  from = "/en/categories/*"
+  to = "/en/posts/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/categories/*"
+  to = "/es/posts/"
+  status = 301
+  force = true
