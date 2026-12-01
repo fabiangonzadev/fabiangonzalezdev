@@ -260,13 +260,6 @@ table td {
       height: 100%;
       width: 100%;
       object-fit: cover;
-      -webkit-filter: blur(10px);
-      filter: blur(10px);
-
-      @supports (-webkit-backdrop-filter: none) or (backdrop-filter: none) {
-        -webkit-filter: none;
-        filter: none;
-      }
     }
   }
 }
@@ -279,12 +272,6 @@ table td {
     &::after {
       will-change: transform;
       background: linear-gradient(180deg, rgba($white, 0.8) 0%, $white 95%);
-
-      @supports (-webkit-backdrop-filter: none) or (backdrop-filter: none) {
-        background: linear-gradient(180deg, rgba($white, 0.65) 0%, $white 95%);
-        -webkit-backdrop-filter: blur(10px);
-        backdrop-filter: blur(10px);
-      }
     }
   }
 }
@@ -298,12 +285,6 @@ table td {
     &::after {
       will-change: transform;
       background: linear-gradient(0, rgba($white, 0.8) 0%, $white 95%);
-
-      @supports (-webkit-backdrop-filter: none) or (backdrop-filter: none) {
-        background: linear-gradient(0, rgba($white, 0.65) 0%, $white 95%);
-        -webkit-backdrop-filter: blur(10px);
-        backdrop-filter: blur(10px);
-      }
     }
   }
 }

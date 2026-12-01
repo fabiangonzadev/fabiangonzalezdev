@@ -27,7 +27,7 @@
 
       <div class="article__meta">
         <a href="{{ "about/" | relLangURL }}" class="article__author-image">
-          <img src="{{ .Site.Params.author.author__avatar }}" alt="{{.Site.Params.author.author__name}}">
+          <img src="{{ .Site.Params.author.author__avatar }}" width="48" height="48" loading="lazy" decoding="async" alt="{{.Site.Params.author.author__name}}">
         </a>
         <div class="article-info">
           <a href="{{ "about/" | relLangURL }}" class="article__author-link">{{.Site.Params.author.author__name}}</a>

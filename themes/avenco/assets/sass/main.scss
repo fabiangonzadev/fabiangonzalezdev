@@ -140,3 +140,8 @@
   .project__content .project__info .project__title,
   .project__content .project__info .project__subtitle { opacity: 1; transform: none; }
 }
+
+.author__left .author__btn-whatsapp { color: #08745d; }
+@media (max-width: 768px) {
+  body, h1, h2, h3, h4, h5, h6, .logo__link { font-family: system-ui, sans-serif; }
+}

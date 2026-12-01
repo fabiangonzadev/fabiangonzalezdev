@@ -10,7 +10,7 @@
             <p class="author__bio">{{ .Site.Params.author.author__bio | markdownify }}</p>
             {{ if .Site.Params.projects.enable }}
             <a class="author__btn-whatsapp" href="{{ .Site.Params.whatsappURL }}">
-             {{ .Site.Params.author.button__text }} <span class="bi bi-whatsapp whatsapp-icon" aria-hidden="true"></span>
+             {{ .Site.Params.author.button__text }} <span class="ion ion-logo-whatsapp whatsapp-icon" aria-hidden="true"></span>
             </a>
 
             <a class="author__btn" href="{{ "projects/" | relLangURL }}">
