@@ -73,9 +73,15 @@
 <div class="container">
   <div class="row">
     <div class="col col-12">
-      <div class="page-image">
-        <img class="lazy" data-src="{{ .Params.Image | absURL }}" alt="{{ .Title }}">
-      </div>
+      {{ if .Params.portrait }}
+        <div class="page-image page-image--portrait">
+          <img src="{{ .Params.Image | relURL }}" width="800" height="800" alt="{{ .Site.Params.author.author__name }}">
+        </div>
+      {{ else }}
+        <div class="page-image">
+          <img class="lazy" data-src="{{ .Params.Image | absURL }}" alt="{{ .Title }}">
+        </div>
+      {{ end }}
     </div>
   </div>
 </div>

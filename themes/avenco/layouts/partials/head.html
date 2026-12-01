@@ -23,7 +23,7 @@
   {{ if .IsHome}}<meta property="og:image" content="{{ .Site.Params.author.author__image | absURL }}">{{ else }}<meta property="og:image" content="{{ .Params.Image | absURL }}">{{ end }}
 
   <link rel="canonical" href="{{ .Permalink }}">
-  {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">{{ end }}
+  {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Site.Language.LanguageCode }}" href="{{ .Permalink }}">{{ end }}
 
   <!-- CSS -->
   {{ with resources.Get "sass/main.scss" | toCSS | minify | fingerprint }}

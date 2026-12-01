@@ -1,9 +1,10 @@
-baseURL = "https://fabiangonzalez.dev"
+baseURL = "https://fabiangonza.dev"
 title = "FabianGonzalezDev"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
 disableDefaultLanguageRedirect = true
 theme = "avenco"
+enableRobotsTXT = true
 
 [params]
   whatsappURL = "https://wa.me/5491138491425"

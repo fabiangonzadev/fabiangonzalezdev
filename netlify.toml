@@ -4,3 +4,20 @@
 
 [build.environment]
   HUGO_VERSION = "0.144.2"
+
+[[redirects]]
+  from = "https://fabiangonzalez.dev/*"
+  to = "https://fabiangonza.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.fabiangonzalez.dev/*"
+  to = "https://fabiangonza.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sitemaps.xml"
+  to = "/sitemap.xml"
+  status = 301

@@ -1,6 +1,6 @@
 #-------------------------------
 # General Site Settings
-baseURL = "https://fabiangonzalez.dev"
+baseURL = "https://fabiangonza.dev"
 languageCode = "en-us"
 title = "Avenco"
 
@@ -96,7 +96,7 @@ cta__button__textdos = "Courses"
 author__name = "Fabian Gonzalez"
 author__title = "👋 Hello I'm Fabian Gonzalez"
 author__bio = "Software Engineer expert in AEM, HTML, CSS, JS, PHP, MySQL, ReactJS. Passionate about technology and web development 🤓."
-author__image = "/images/600x600.png"
+author__image = "/images/fabian-gonzalez.jpg"
 author__avatar = "/images/200x200.png"
 button__text = "Send me a Whatsapp"
 button__textTwo = "See my projects"
@@ -235,7 +235,7 @@ link = "https://x.com/fabiangonzadev"
 [[params.social]]
 icon = "ion-logo-github"
 name = "Github"
-link = "https://github.com/fabiangonzalezdev"
+link = "https://github.com/fabiangonzadev"
 
 # [[params.social]]
 #  icon = "ion-logo-pinterest"
@@ -330,7 +330,7 @@ cta__button__url = "https://wa.me/5491138491425"
 author__name = "Fabian Gonzalez"
 author__title = "👋 Hola, soy Fabian Gonzalez"
 author__bio = "Ingeniero de software experto en AEM, HTML, CSS, JS, PHP, MySQL, ReactJS. Apasionado por la tecnología y el desarrollo web 🤓."
-author__image = "/images/600x600.png"
+author__image = "/images/fabian-gonzalez.jpg"
 author__avatar = "/images/200x200.png"
 button__text = "Envíame un Whatsapp"
 button__textTwo = "Ver mis proyectos"

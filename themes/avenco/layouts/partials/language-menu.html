@@ -1,8 +1,8 @@
 <li class="nav__item site-language">
   <details>
     <summary class="nav__link">
-      <span class="screen-reader-text">{{ if eq .Lang "es" }}Idioma: {{ else }}Language: {{ end }}</span>
-      {{ .Site.Language.LanguageName }}
+      <span class="site-language__label">{{ if eq .Lang "es" }}Idioma{{ else }}Language{{ end }}</span>
+      <span lang="{{ .Lang }}">{{ .Site.Language.LanguageName }}</span>
     </summary>
     <ul class="site-language__options list-reset">
       {{ $page := . }}
