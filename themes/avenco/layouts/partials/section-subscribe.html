@@ -15,12 +15,9 @@
           </div>
 
 
-            <label class="screen-reader-text">Email address</label>
-     
-
-            <button class="button button--big button_whatsapp" onclick="window.location.href='https://api.whatsapp.com/send?phone=5491128973151'">
-              {{ .Site.Params.mailchimp.mailchimp__button__text }} <span class="bi bi-whatsapp whatsapp-icon"></span>
-            </button>
+            <a class="button button--big button_whatsapp" href="{{ .Site.Params.whatsappURL }}">
+              {{ .Site.Params.mailchimp.mailchimp__button__text }} <span class="bi bi-whatsapp whatsapp-icon" aria-hidden="true"></span>
+            </a>
     
     
 

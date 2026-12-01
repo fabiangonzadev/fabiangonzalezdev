@@ -2,5 +2,5 @@
   command = "hugo --minify"
   publish = "public"
 
-[context.production.environment]
-  HUGO_VERSION = "0.121.2"
+[build.environment]
+  HUGO_VERSION = "0.144.2"

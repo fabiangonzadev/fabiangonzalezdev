@@ -4,6 +4,12 @@ defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
 theme = "avenco"
 
+[params]
+  whatsappURL = "https://wa.me/5491138491425"
+
+[services.googleAnalytics]
+  ID = "G-4DGKG29WJM"
+
 [languages]
   [languages.en]
     languageName = "English"

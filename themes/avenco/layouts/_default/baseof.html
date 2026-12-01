@@ -3,14 +3,13 @@
 
 {{ partial "head.html" . }}
 
-  <body>
-
-    {{ template "_internal/google_analytics.html" . }}
+  <body id="top">
+    <a class="skip-link" href="#site-content">{{ if eq .Lang "es" }}Saltar al contenido{{ else }}Skip to content{{ end }}</a>
 
     {{ if .Site.Params.global.image.enable }}
       <div class="top-cover">
         <div class="cover-image">
-          <img class="lazy" data-src="{{.Site.Params.global.image.cover__image}}" alt="{{.Site.Params.title}}">
+          <img src="{{ .Site.Params.global.image.cover__image | relURL }}" alt="" fetchpriority="low">
         </div>
       </div>
     {{ end }}
@@ -18,7 +17,7 @@
     {{ partial "header.html" . }}
 
     <!-- begin content -->
-    <main class="content animate" aria-label="Content">
+    <main class="content" id="site-content" tabindex="-1">
       {{ block "main" . }}{{ end }}
     </main>
     <!-- end content -->
@@ -27,7 +26,7 @@
 
     {{ partial "section-subscribe.html" . }}
 
-    <div class="top" title="Top"><i class="ion ion-ios-arrow-up"></i></div>
+    <a class="top" href="#top" aria-label="{{ if eq .Lang "es" }}Volver arriba{{ else }}Back to top{{ end }}"><span aria-hidden="true">↑</span></a>
 
     {{ partial "footer.html" . }}
 

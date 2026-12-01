@@ -6,23 +6,26 @@
       <div class="header__inner col col-12">
 
         <div class="logo">
-          <a class="logo__link" href="{{ .Site.BaseURL }}">
+          <a class="logo__link" href="{{ .Site.Home.RelPermalink }}">
             {{ if .Site.Params.logo }}
-            <img class="logo__image" src="{{ .Site.BaseURL }}{{ .Site.Params.logo }}" alt="{{ .Site.Title }}">
+            <img class="logo__image" src="{{ .Site.Params.logo | relURL }}" width="829" height="150" alt="{{ .Site.Title }}">
             {{ else }}
               {{ .Site.Title }}
             {{ end }}
           </a>
         </div>
 
-        <nav class="main-nav">
+        <button type="button" class="nav-button" aria-controls="site-navigation" aria-expanded="false">
+          <span class="nav__icon nav__icon-menu" aria-hidden="true">☰</span>
+          <span class="screen-reader-text">{{ if eq .Lang "es" }}Menú{{ else }}Menu{{ end }}</span>
+        </button>
+
+        <nav class="main-nav" id="site-navigation" aria-label="{{ if eq .Lang "es" }}Navegación principal{{ else }}Main navigation{{ end }}">
     
           
           <div class="main-nav__box">
 
-            <div class="nav__icon-close">
-              <i class="ion ion-md-close"></i>
-            </div>
+            <button type="button" class="nav__icon-close" aria-label="{{ if eq .Lang "es" }}Cerrar menú{{ else }}Close menu{{ end }}">×</button>
             <div class="nav__title">Menu</div>
             <ul class="nav__list list-reset">
 
@@ -60,7 +63,7 @@
                 <a href="{{ .Site.Language.Params.menu.button.cta__button__url }}" 
                    class="nav__link cta-button button_whatsapp">
                    {{ .Site.Language.Params.menu.button.cta__button__text }}  
-                   <span class="bi bi-whatsapp whatsapp-icon"></span>
+                   <span class="bi bi-whatsapp whatsapp-icon" aria-hidden="true"></span>
                 </a>
               </li>
               
@@ -72,9 +75,6 @@
           </div>
         </nav>
 
-        <div class="nav-button">
-          <i class="nav__icon nav__icon-menu ion ion-md-menu"></i>
-        </div>
 
       </div>
     </div>

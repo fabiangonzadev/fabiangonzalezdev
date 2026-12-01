@@ -116,3 +116,27 @@
 @import '4-layouts/project';
 /* >>>>>>>>>>>>>> :: 4.3-Tags Page <<<<<<<<<<<<<<< */
 @import '4-layouts/tags-page';
+/* Keyboard focus and touch controls use the theme's existing palette. */
+:focus-visible { outline: 2px solid $primary-color; outline-offset: 4px; }
+.skip-link { position: fixed; z-index: 1000; top: 12px; left: 12px; padding: 10px 16px; background: $white; transform: translateY(-160%); }
+.skip-link:focus { transform: none; }
+.nav-button, .nav__icon-close { border: 0; background: transparent; }
+@media (min-width: 1025px) { .nav-button { display: none; } }
+@media (max-width: 1024px) {
+  .nav-button { display: grid; place-items: center; width: 44px; height: 44px; }
+}
+.author__bio { overflow-wrap: break-word; }
+.author__name { text-wrap: balance; }
+.author__left .author__btn,
+.author__left .author__btn-whatsapp { min-height: 44px; }
+.top { visibility: hidden; }
+.top.is-active { visibility: visible; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+@media (hover: none) {
+  .project__content .project__image::before { opacity: 1; visibility: visible; background: linear-gradient(transparent 35%, rgba(16, 13, 25, .88)); }
+  .project__content .project__info .project__title,
+  .project__content .project__info .project__subtitle { opacity: 1; transform: none; }
+}

@@ -1,64 +1,34 @@
-window.addEventListener("load", function(){
+document.addEventListener("DOMContentLoaded", function () {
   'use strict';
 
-  /* =======================
-  // Menu
-  ======================= */
-  var body = document.querySelector("body"),
-  // contactBox = document.querySelector(".contact-modal"),
-  contactOpenButton = document.querySelector(".cta-button"),
-  contactCloseButton = document.querySelector(".contact-close"),
-  menuOpenIcon = document.querySelector(".nav__icon-menu"),
-  menuCloseIcon = document.querySelector(".nav__icon-close"),
-  menuList = document.querySelector(".main-nav");
+  const menuButton = document.querySelector('.nav-button');
+  const closeButton = document.querySelector('.nav__icon-close');
+  const navigation = document.querySelector('#site-navigation');
 
-/*
-  menuOpenIcon.addEventListener("click", () => {
-    menuOpen();
+  function setMenu(open) {
+    menuButton.setAttribute('aria-expanded', String(open));
+    navigation.classList.toggle('is-open', open);
+    (open ? closeButton : menuButton).focus();
+  }
+
+  menuButton.addEventListener('click', () => setMenu(true));
+  closeButton.addEventListener('click', () => setMenu(false));
+  document.addEventListener('keydown', (event) => {
+    if (!navigation.classList.contains('is-open')) return;
+    if (event.key === 'Escape') setMenu(false);
+    if (event.key !== 'Tab') return;
+    const controls = Array.from(navigation.querySelectorAll('button, a[href]'))
+      .filter((control) => control.getClientRects().length);
+    const first = controls[0];
+    const last = controls[controls.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
   });
-
-  menuCloseIcon.addEventListener("click", () => {
-    menuClose();
-  });
-
-  if (contactBox) {
-    contactOpenButton.addEventListener("click", (e) => {
-      e.preventDefault();
-      contactOpen();
-    });
-  }
-
-  if (contactBox) {
-    contactCloseButton.addEventListener("click", (e) => {
-      contactClose();
-    });
-  }
-
-  function menuOpen() {
-    menuList.classList.add("is-open");
-  }
-
-  function menuClose() {
-    menuList.classList.remove("is-open");
-  }
-
-  function contactOpen() {
-    contactBox.classList.add("is-visible");
-    menuList.classList.remove("is-open");
-  }
-
-  function contactClose() {
-    contactBox.classList.remove("is-visible");
-  }
-
-*/
-  /* =======================
-  // Animation Load Page
-  ======================= */
-  setTimeout(function(){
-    body.classList.add("is-in");
-  },150)
-
 
   /* ======================================
   // Stop Animations During Window Resizing

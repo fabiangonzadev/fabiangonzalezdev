@@ -3,7 +3,6 @@
 baseURL = "https://fabiangonzalez.dev"
 languageCode = "en-us"
 title = "Avenco"
-googleAnalytics = "G-4DGKG29WJM"       # Add your identifier. For example UA-99631805-1.
 
 #-------------------------------
 # Pagination settings:
@@ -86,7 +85,7 @@ weight = 2
 # Call to action button
 [params.menu.button]
 cta__button__text = "Send me a Whatsapp"
-cta__button__url = "https://api.whatsapp.com/send?phone=5491128973151"
+cta__button__url = "https://wa.me/5491138491425"
 
 [params.menu.buttondos]
 cta__button__textdos = "Courses"
@@ -284,7 +283,7 @@ weight = 6
 
 [languages.en.params.menu.button]
 cta__button__text = "Send me a Whatsapp"
-cta__button__url = "https://api.whatsapp.com/send?phone=5491128973151"
+cta__button__url = "https://wa.me/5491138491425"
 
 [languages.es]
 languageName = "Español"
@@ -309,7 +308,7 @@ weight = 6
 
 [languages.es.params.menu.button]
 cta__button__text = "Envíame un Whatsapp"
-cta__button__url = "https://api.whatsapp.com/send?phone=5491128973151"
+cta__button__url = "https://wa.me/5491138491425"
 
 [languages.es.params.author]
 author__name = "Fabian Gonzalez"

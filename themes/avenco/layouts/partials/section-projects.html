@@ -9,7 +9,7 @@
           <div class="section__info">
             <div class="section__head">
               <h2 class="section__title">{{ .Site.Language.Params.projects.projects__title | safeHTML }}</h2>
-              <a class="section__link" href="/projects">{{ .Site.Language.Params.view_all }} <i class="ion ion-md-arrow-forward"></i></a>
+              <a class="section__link" href="{{ "projects/" | relLangURL }}">{{ if eq .Lang "es" }}Ver todo{{ else }}View all{{ end }} <i class="ion ion-md-arrow-forward" aria-hidden="true"></i></a>
             </div>
             {{ if .Site.Language.Params.projects.projects__description }}
               <p class="section__description">{{ .Site.Language.Params.projects.projects__description }}</p>
@@ -21,7 +21,7 @@
             <article class="project col col-4 col-d-6 col-t-12">
               <div class="project__content">
                 <a href="{{ .RelPermalink }}" class="project__image">
-                  <img class="lazy" data-src="{{ .Params.Image | absURL }}" alt="{{ .Params.Title }}">
+                  <img loading="lazy" decoding="async" src="{{ .Params.Image | relURL }}" alt="{{ .Params.Title }}">
                 </a>
                 <div class="project__info">
                   <div class="project__info-wrap">

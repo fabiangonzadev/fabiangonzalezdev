@@ -9,11 +9,11 @@
             <h1 class="author__name">{{ .Site.Params.author.author__title | safeHTML }}</h1>
             <p class="author__bio">{{ .Site.Params.author.author__bio | markdownify }}</p>
             {{ if .Site.Params.projects.enable }}
-            <a class="author__btn-whatsapp" href="https://api.whatsapp.com/send?phone=5491128973151">
-             {{ .Site.Params.author.button__text }} <span class="bi bi-whatsapp whatsapp-icon"></span>
+            <a class="author__btn-whatsapp" href="{{ .Site.Params.whatsappURL }}">
+             {{ .Site.Params.author.button__text }} <span class="bi bi-whatsapp whatsapp-icon" aria-hidden="true"></span>
             </a>
 
-            <a class="author__btn" href="/projects">
+            <a class="author__btn" href="{{ "projects/" | relLangURL }}">
               {{ .Site.Params.author.button__textTwo }}
          
              </a>
@@ -22,7 +22,14 @@
 
           <div class="author__right">
             <div class="author__image">
-              <img class="lazy" data-src="{{ .Site.Params.author.author__image }}" alt="{{.Site.Params.author.author__name}}'s Picture">
+              {{ $portrait := resources.Get (replaceRE "^/images/" "img/" .Site.Params.author.author__image) }}
+              {{ with $portrait }}
+                {{ $small := .Resize "360x webp q78" }}
+                {{ $large := .Resize "600x webp q82" }}
+                <img src="{{ $large.RelPermalink }}" srcset="{{ $small.RelPermalink }} 360w, {{ $large.RelPermalink }} 600w" sizes="(max-width: 576px) calc(100vw - 32px), 480px" width="{{ $large.Width }}" height="{{ $large.Height }}" fetchpriority="high" alt="{{ $.Site.Params.author.author__name }}">
+              {{ else }}
+                <img src="{{ .Site.Params.author.author__image | relURL }}" fetchpriority="high" alt="{{ .Site.Params.author.author__name }}">
+              {{ end }}
             </div>
           </div>
 

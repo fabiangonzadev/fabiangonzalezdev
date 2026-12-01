@@ -35,7 +35,9 @@
 }
 
 .logo__image {
-  max-height: 50px;
+  width: 200px;
+  max-width: 62vw;
+  height: auto;
 }
 
 /* Nav */
@@ -48,7 +50,7 @@
     left: 0;
     right: 0;
     bottom: 0;
-    z-index: -1;
+    visibility: hidden;
     opacity: 0;
     overflow: auto;
     background: $white;
@@ -56,6 +58,7 @@
 
     &.is-open {
       z-index: 999;
+      visibility: visible;
       opacity: 1;
       transition: all .25s ease;
     }
