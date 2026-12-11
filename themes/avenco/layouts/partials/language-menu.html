@@ -1,9 +1,13 @@
 <li class="nav__item site-language">
-  <details>
-    <summary class="nav__link">
+  <button type="button" class="site-language__trigger" aria-haspopup="dialog" aria-controls="language-dialog" aria-expanded="false">
       <span class="site-language__label">{{ if eq .Lang "es" }}Idioma{{ else }}Language{{ end }}</span>
       <span lang="{{ .Lang }}">{{ .Site.Language.LanguageName }}</span>
-    </summary>
+  </button>
+  <dialog id="language-dialog" class="language-dialog" aria-labelledby="language-title">
+    <div class="language-dialog__header">
+      <h2 id="language-title">{{ if eq .Lang "es" }}Elegí tu idioma{{ else }}Choose your language{{ end }}</h2>
+      <button type="button" class="language-dialog__close" aria-label="{{ if eq .Lang "es" }}Cerrar{{ else }}Close{{ end }}">×</button>
+    </div>
     <ul class="site-language__options list-reset">
       {{ $page := . }}
       {{ range .Sites }}
@@ -13,11 +17,11 @@
           {{ if eq .Lang $site.Language.Lang }}{{ $destination = . }}{{ end }}
         {{ end }}
         <li>
-          <a class="nav__link" href="{{ $destination.RelPermalink }}" lang="{{ .Language.Lang }}"
+          <a href="{{ $destination.RelPermalink }}" lang="{{ .Language.Lang }}"
              hreflang="{{ .Language.Lang }}" data-site-language="{{ .Language.Lang }}"
              {{ if eq $page.Lang .Language.Lang }}aria-current="true"{{ end }}>{{ .Language.LanguageName }}</a>
         </li>
       {{ end }}
     </ul>
-  </details>
+  </dialog>
 </li>

@@ -9,6 +9,7 @@
             <h1 class="author__name">{{ .Site.Params.author.author__title | safeHTML }}</h1>
             <p class="author__bio">{{ .Site.Params.author.author__bio | markdownify }}</p>
             {{ if .Site.Params.projects.enable }}
+            <div class="author__actions">
             <a class="author__btn-whatsapp" href="{{ .Site.Params.whatsappURL }}">
              {{ .Site.Params.author.button__text }} <span class="ion ion-logo-whatsapp whatsapp-icon" aria-hidden="true"></span>
             </a>
@@ -17,6 +18,7 @@
               {{ .Site.Params.author.button__textTwo }}
          
              </a>
+            </div>
             {{ end }}
           </div>
 

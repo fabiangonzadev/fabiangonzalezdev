@@ -1,10 +1,11 @@
 ---
 title: Sobre mí
 description: Fabian Gonza, Software Engineering Lead especializado en AEM y desarrollo full stack. Experiencia en Activia, Profuturo, JennAir, Keysight, QuidelOrtho y Unilever.
-image: /images/fabian-gonzalez-about.webp
-image_alt: Fabian Gonza de camisa celeste, en un retrato horizontal
-image_width: 1080
-image_height: 607
+image: /images/fabian-gonza-azul-acero.jpg
+image_alt: Retrato de Fabian Gonza sobre fondo azul acero
+layout: about
+image_width: 1024
+image_height: 1024
 translationKey: about
 ---
 Soy **Fabian Gonza**, **Software Engineering Lead** especializado en Adobe Experience Manager (AEM) y desarrollo full stack. Trabajo desde Buenos Aires con equipos distribuidos. Llevo más de diez años en desarrollo web y hoy lidero el trabajo de AEM para **Activia Estados Unidos y Canadá**, en el programa global de Danone con Baufest.

@@ -1,3 +1,7 @@
+/* Stretch the slider row without fixing or truncating testimonial text. */
+.testimonials__slider { display: flex; align-items: stretch; }
+.testimonials__slider.tns-slider > .testimonial-item { display: flex; height: auto; }
+
 /* Testimonials */
 .testimonial-item {
   position: relative;
@@ -16,6 +20,9 @@
   }
 
   .testimonial-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
     padding: 36px;
     border-radius: 30px;
     color: $white;
@@ -23,7 +30,8 @@
 
     .client-meta {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
+      margin-top: auto;
     }
     
     .client-text {
@@ -33,6 +41,7 @@
 
     .image-container {
       position: relative;
+      flex: 0 0 60px;
       width: 60px;
       height: 60px;
       margin-right: 12px;

@@ -478,3 +478,10 @@
     }
   }
 }
+/* CV portrait stays beside the introduction, then the experience uses full width. */
+.about-page { display: flow-root; }
+.about-page__portrait { float: left; width: 160px; height: auto; margin: 0 28px 20px 0; border-radius: 16px; }
+.about-page .page__content h2 { clear: both; }
+@media (max-width: 576px) {
+  .about-page__portrait { float: none; display: block; width: 120px; margin: 0 0 24px; }
+}

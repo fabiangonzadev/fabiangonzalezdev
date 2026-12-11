@@ -13,16 +13,38 @@ document.addEventListener("DOMContentLoaded", function () {
 
   menuButton.addEventListener('click', () => setMenu(true));
   closeButton.addEventListener('click', () => setMenu(false));
-  document.addEventListener('click', (event) => {
-    const languageMenu = navigation.querySelector('.site-language details[open]');
-    if (languageMenu && !languageMenu.contains(event.target)) languageMenu.open = false;
+  const languageButton = document.querySelector('.site-language__trigger');
+  const languageDialog = document.querySelector('#language-dialog');
+  // Keep the modal outside the mobile nav's visibility and stacking contexts.
+  document.body.append(languageDialog);
+  languageButton.addEventListener('click', () => {
+    languageDialog.showModal();
+    languageButton.setAttribute('aria-expanded', 'true');
+    languageDialog.querySelector('[aria-current="true"]').focus();
+  });
+  languageDialog.querySelector('.language-dialog__close').addEventListener('click', () => languageDialog.close());
+  languageDialog.addEventListener('click', (event) => {
+    const bounds = languageDialog.getBoundingClientRect();
+    if (event.target === languageDialog && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom)) languageDialog.close();
+  });
+  languageDialog.addEventListener('close', () => {
+    languageButton.setAttribute('aria-expanded', 'false');
+    languageButton.focus();
   });
   document.addEventListener('keydown', (event) => {
-    const languageMenu = navigation.querySelector('.site-language details[open]');
-    if (event.key === 'Escape' && languageMenu) {
-      event.preventDefault();
-      languageMenu.open = false;
-      languageMenu.querySelector('summary').focus();
+    if (languageDialog.open) {
+      if (event.key === 'Tab') {
+        const controls = Array.from(languageDialog.querySelectorAll('button, a[href]'));
+        const first = controls[0];
+        const last = controls[controls.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
       return;
     }
     if (!navigation.classList.contains('is-open')) return;

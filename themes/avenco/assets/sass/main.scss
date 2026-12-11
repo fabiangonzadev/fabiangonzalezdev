@@ -146,77 +146,32 @@
   body, h1, h2, h3, h4, h5, h6, .logo__link { font-family: system-ui, sans-serif; }
 }
 
-.site-language details { position: relative; font: inherit; }
-.main-nav .site-language summary.nav__link {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 0 12px;
-  border: 1px solid rgba($primary-color, .38);
-  border-radius: 8px;
-  color: $primary-color;
-  background: rgba($primary-color, .06);
-  font-family: inherit;
-  line-height: 1.3;
-  list-style: none;
-  white-space: nowrap;
-  cursor: pointer;
+ .site-language__trigger {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 48px; padding: 12px 16px;
+  border: 1px solid rgba($primary-color, .38); border-radius: 10px;
+  color: $primary-color; background: rgba($primary-color, .06);
+  font: inherit; font-size: 16px; font-weight: 800; line-height: 1.3; cursor: pointer;
 }
-.site-language__label {
-  padding-inline-end: 8px;
-  border-inline-end: 1px solid rgba($primary-color, .28);
-  font-size: .82em;
+.site-language__label { padding-inline-end: 10px; border-inline-end: 1px solid rgba($primary-color, .28); }
+.site-language__trigger::after { content: "⌄"; }
+.site-language__trigger:hover { background: rgba($primary-color, .12); }
+.language-dialog {
+  position: fixed; inset: 0; margin: auto; width: calc(100% - 32px); max-width: 400px;
+  max-height: calc(100dvh - 32px); overflow: auto; padding: 24px;
+  border: 1px solid $border-color; border-radius: 20px; color: $heading-font-color;
+  background: $white; box-shadow: 0 24px 80px rgba(0, 0, 0, .2);
 }
-.main-nav .site-language summary.nav__link:hover,
-.main-nav .site-language details[open] summary.nav__link {
-  border-color: $primary-color;
-  background: rgba($primary-color, .12);
-}
-.site-language summary:focus-visible,
-.site-language__options a:focus-visible {
-  outline: 2px solid $primary-color;
-  outline-offset: 2px;
-}
-.site-language summary::-webkit-details-marker { display: none; }
-.site-language summary::after {
-  display: block;
-  width: 7px;
-  height: 7px;
-  margin-bottom: 4px;
-  border-right: 1.5px solid currentColor;
-  border-bottom: 1.5px solid currentColor;
-  content: "";
-  transform: rotate(45deg);
-}
-.site-language details[open] summary::after { transform: rotate(225deg); }
-.site-language__options {
-  position: absolute;
-  z-index: 20;
-  inset: 100% 0 auto auto;
-  min-width: 142px;
-  margin: 0;
-  padding: 6px;
-  border: 1px solid $border-color;
-  border-radius: 10px;
-  background: $white;
-  box-shadow: 0 10px 28px rgba(0, 0, 0, .1);
-}
-.site-language__options a,
-.main-nav .site-language__options a.nav__link {
-  display: flex;
-  align-items: center;
-  min-height: 44px;
-  margin: 0;
-  padding: 6px 12px;
-  border-radius: 6px;
-  white-space: nowrap;
-}
-.site-language__options [aria-current="true"] { color: $primary-color; font-weight: 800; }
-@media (max-width: 1024px) {
-  .site-language__options { position: static; margin: 6px 0 12px; box-shadow: none; }
-  .main-nav .site-language summary.nav__link { width: fit-content; margin-bottom: 8px; }
-}
+.language-dialog::backdrop { background: rgba(20, 16, 55, .3); backdrop-filter: blur(6px); }
+.language-dialog__header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.language-dialog__header h2 { margin: 0; font-size: 24px; }
+.language-dialog__close { flex: 0 0 44px; height: 44px; border: 0; border-radius: 50%; background: rgba($primary-color, .08); color: $primary-color; font-size: 28px; cursor: pointer; }
+.site-language__options { display: grid; gap: 10px; margin: 0; }
+.site-language__options a { display: flex; align-items: center; min-height: 52px; padding: 12px 16px; border: 1px solid $border-color; border-radius: 10px; font-size: 18px; }
+.site-language__options [aria-current="true"] { color: $primary-color; background: rgba($primary-color, .06); border-color: $primary-color; font-weight: 800; }
+.site-language__options a:hover { background: rgba($primary-color, .1); }
+@media (max-width: 1024px) { .site-language__trigger { margin-bottom: 24px; } }
+body:has(.language-dialog[open]) { overflow: hidden; }
 .cookie-notice[hidden], .footer-privacy [hidden] { display: none; }
 .cookie-notice {
   position: fixed;

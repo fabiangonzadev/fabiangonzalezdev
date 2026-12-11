@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="container">
+  <div class="page-head"><h1 class="page-title">{{ .Title }}</h1></div>
+  <article class="page about-page">
+    <img class="about-page__portrait" src="{{ .Params.image | relURL }}" width="{{ .Params.image_width }}" height="{{ .Params.image_height }}" alt="{{ .Params.image_alt }}" fetchpriority="high">
+    <div class="page__content">{{ .Content }}</div>
+  </article>
+</div>
+{{ end }}

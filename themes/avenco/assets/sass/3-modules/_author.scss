@@ -70,7 +70,7 @@
   }
 
   .author__btn {
-    margin-top: 22px;
+
     display: inline-flex;
     justify-content: center;
     align-items: center;
@@ -113,14 +113,14 @@
     }
 
     @media only screen and (max-width: $desktop) {
-      margin-top: 16px;
+
       width: 100%;
       justify-content: center;
     }
   }
 
   .author__btn-whatsapp {
-    margin-top: 22px;
+
     display: inline-flex;
     justify-content: center;
     align-items: center;
@@ -135,7 +135,7 @@
     outline: none;
     cursor: pointer;
     transition: all .35s;
-    margin-left: 10px;
+
 
     &:hover {
       background-color: rgba(#25D366, 0.08);
@@ -164,7 +164,7 @@
     }
 
     @media only screen and (max-width: $desktop) {
-      margin-top: 16px;
+
       width: 100%;
       justify-content: center;
     }
@@ -389,3 +389,12 @@ height: 380px;
   text-align: center;
   max-width: 90%;
 }
+
+.author__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 12px;
+  margin-top: 24px;
+}
+.author__actions a { text-align: center; }
