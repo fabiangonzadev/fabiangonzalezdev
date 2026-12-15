@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 | Fabian Gonza</title>
+  <script>
+    const legacy = location.pathname.match(/^\/(en|es)\/categories(?:\/|$)/);
+    if (legacy) location.replace('/' + legacy[1] + '/posts/' + location.search + location.hash);
+  </script>
+  <style>
+    body { margin: 12vh auto; padding: 24px; max-width: 38rem; font: 1.2rem/1.6 system-ui, sans-serif; color: #16113e; }
+    a { color: #4235d0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>404 · Fabian Gonza</h1>
+    <p lang="es">Página no encontrada. <a href="/es/">Volver al inicio</a></p>
+    <p>Page not found. <a href="/en/">Back to home</a></p>
+  </main>
+</body>
+</html>
