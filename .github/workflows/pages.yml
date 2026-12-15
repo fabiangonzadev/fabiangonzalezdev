@@ -1,0 +1,34 @@
+name: Publish Hugo portfolio
+on:
+  push:
+    branches: [codex/portfolio-hugo]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.144.2'
+          extended: true
+      - run: hugo --minify --destination _site
+      - run: cp _site/sitemap.xml _site/sitemaps.xml
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: publish
